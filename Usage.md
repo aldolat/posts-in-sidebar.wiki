@@ -1,3 +1,67 @@
-In writing... :)
+# Installation #
+
+Like other WordPress plugins, Posts in Sidebar can be installed via the WordPress dashboard. Look for _Posts in sidebar_, install it, and activate it.
+
+Once installed, the plugin will ad a new widget in the administration panel for widgets, like this:
 
 [[/images/screenshot1.png|alt=The widget panel]]
+
+The widget is very full of options so to let you controll almost every aspect of the output. For example, many users asked for help to reduce or simply change the space between every line of the output: while this could be accomplished via editing the CSS file of the theme, some users didn't know this and to avoid new requests of this type I added the options to control the space.
+
+If you take a look at the options in the widget, it should be simple to understand and very self explanatory. Play with this options until you are satisfied with the results!
+
+# Adding a custom image size #
+
+[[/images/image_sizes.png|The image sizes menu|align=left]] With _Posts in Sidebar_ you can choose which size of the featured image the plugin should show. If none of the standard image size doesn't fit your needs, you can add the size you like editing the `functions.php` file of your current theme.
+
+Open the file `functions.php` via the WordPress dashboard, go to the end of the file, and look for this symbol: `?>`. If it is there, add the following lines before it; otherwise add these lines just at the end of the file:
+
+	function my_featured_image_sizes() {
+		add_theme_support( 'post-thumbnails' );
+		add_image_size( 'pis_image_75_hardcrop', 75, 75, true );
+		add_image_size( 'pis_image_75_softcrop', 75, 75, false );
+	}
+	add_action( 'after_setup_theme', 'my_featured_image_sizes');
+
+The function `add_theme_support` add the support for the featured image and `add_image_size` adds the new image sizes. The second function has some values and let's explain them here:
+
+1. the first value is the name that will show up in the widget panel, so give him a descriptive but short name; use only underscores instead of spaces;
+1. the second value controls the width of the image;
+1. the third value of the image controls the height of the image;
+1. the fourth value controls if the image should be cropped in the dimension you provided (filling all the space, in this case a square of 75x75 pixels) or if the image should be fully displayed but inserted in a 75x75 square. More info [here](http://codex.wordpress.org/Function_Reference/add_image_size).
+
+Change the values `75` and `true`|`false` according your needs.
+
+Save the file. Now go to your widget panel and the new size should be there.
+
+Take note that all the images you already uploaded won't have the newly defined sizes: only the new images you'll upload from now will have. To regenerate all the sizes for all the images, you can use a plugin like [Simple Image Sizes](http://wordpress.org/plugins/simple-image-sizes/). This plugin will help you on regenerate all the images at once or one by one.
+
+# Floating the featured image #
+
+The widget panel has a dropdown menu to make floating the image displayed:
+
+[[/images/floating.png|alt=The floating menu]]
+
+If you select an option different than "Do not change", the widget will add the WordPress standard classes to the image. The class names are:
+
+* `alignleft`
+* `alignright`
+* `aligncenter`
+
+Usually WordPress themes already have these classes; if not, add this code to your CSS file (look for `style.css` in the root folder of your theme):
+
+	.alignleft {
+		float: left;
+		margin-right: 10px;
+	}
+	.alignright {
+		float: right;
+		margin-left: 10px;
+	}
+	.aligncenter {
+		display: block;
+		margin: 0 auto;
+	}
+
+Change the margin values according your needs.
+
