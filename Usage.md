@@ -130,5 +130,5 @@ For example, to add a class to the categories and tags list, use this function:
 	    $list = str_replace( '<a href', '<a class="my-class" href', $list );
 	    return $list;
 	}
-	add_filter( 'pis_tag_filter', 'add_class_to_the_term_list' );
-	add_filter( 'pis_category_filter', 'add_class_to_the_term_list' );
+	add_filter( 'pis_categories_list', 'add_class_to_the_term_list' );
+	add_filter( 'pis_tags_list', 'add_class_to_the_term_list' );
