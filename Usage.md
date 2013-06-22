@@ -4,7 +4,7 @@ Like other WordPress plugins, Posts in Sidebar can be installed via the WordPres
 
 Once installed, the plugin will ad a new widget in the administration panel for widgets, like this:
 
-[[/images/screenshot1.png|alt=The widget panel]]
+[[/images/screenshot1.png|alt=The widget panel|align=center]]
 
 The widget is very full of options so to let you controll almost every aspect of the output. For example, many users asked for help to reduce or simply change the space between every line of the output: while this could be accomplished via editing the CSS file of the theme, some users didn't know this and to avoid new requests of this type I added the options to control the space.
 
@@ -12,7 +12,7 @@ If you take a look at the options in the widget, it should be simple to understa
 
 # Adding a custom image size #
 
-[[/images/image_sizes.png|The image sizes menu|align=left]] With _Posts in Sidebar_ you can choose which size of the featured image the plugin should show. If none of the standard image size doesn't fit your needs, you can add the size you like editing the `functions.php` file of your current theme.
+[[/images/image_sizes.png|float|alt=The image sizes menu|align=left]] With _Posts in Sidebar_ you can choose which size of the featured image the plugin should show. If none of the standard image size doesn't fit your needs, you can add the size you like editing the `functions.php` file of your current theme.
 
 Open the file `functions.php` via the WordPress dashboard, go to the end of the file, and look for this symbol: `?>`. If it is there, add the following lines before it; otherwise add these lines just at the end of the file:
 
@@ -40,7 +40,7 @@ Take note that all the images you already uploaded won't have the newly defined 
 
 The widget panel has a dropdown menu to make floating the image displayed:
 
-[[/images/floating.png|alt=The floating menu]]
+[[/images/floating.png|float|align=left|alt=The floating menu]]
 
 If you select an option different than "Do not change", the widget will add the WordPress standard classes to the image. The class names are:
 
