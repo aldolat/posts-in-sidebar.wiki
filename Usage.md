@@ -1,4 +1,4 @@
-# Installation #
+## Installation ##
 
 Like other WordPress plugins, Posts in Sidebar can be installed via the WordPress dashboard. Look for _Posts in sidebar_, install it, and activate it.
 
@@ -10,7 +10,7 @@ The widget is very full of options so to let you control almost every aspect of 
 
 If you take a look at the options in the widget, it should be simple to understand and very self explanatory. Play with this options until you are satisfied with the results!
 
-# Adding a custom image size #
+## Adding a custom image size ##
 
 [[/images/image_sizes.png|float|frame|alt=The image sizes menu|align=left]] With _Posts in Sidebar_ you can choose which size of the featured image the plugin should show. If none of the standard image size doesn't fit your needs, you can add the size you like editing the `functions.php` file of your current theme.
 
@@ -36,7 +36,7 @@ Save the file. Now go to your widget panel and the new size should be there.
 
 Take note that all the images you already uploaded won't have the newly defined sizes: only the new images you'll upload from now will have. To regenerate all the sizes for all the images, you can use a plugin like [Simple Image Sizes](http://wordpress.org/plugins/simple-image-sizes/). This plugin will help you on regenerate all the images at once or one by one.
 
-# Floating the featured image #
+## Floating the featured image ##
 
 The widget panel has a dropdown menu to make floating the image displayed:
 
@@ -65,11 +65,11 @@ Usually WordPress themes already have these classes; if not, add this code to yo
 
 Change the margin values according your needs.
 
-# Filtering the output #
+## Filtering the output ##
 
 The output of _Posts in Sidebar_ can be filtered (i.e. changed) in some points. There are multiple hooks for filters added in the code.
 
-## Hooks for single classes ##
+### Hooks for single classes ###
 
 	pis_intro_class
 	pis_ul_class
@@ -107,7 +107,7 @@ To modify the output of the class, use a function like this:
 
 This filter will add the class "my-example-class" to the default.
 
-## Hooks for all the classes ##
+### Hooks for all the classes ###
 
 	pis_classes
 
@@ -119,7 +119,7 @@ To remove all the classes at once, add this function:
 	}
 	add_filter( 'pis_classes', 'remove_all_classes' );
 
-## Hooks for categories and tags list ##
+### Hooks for categories and tags list ###
 
 	pis_categories_list
 	pis_tags_list
