@@ -6,7 +6,7 @@ Once installed, the plugin will ad a new widget in the administration panel for 
 
 [[/images/widget-panel.png|alt=The widget panel|align=center|frame]]
 
-The widget is very full of options so to let you controll almost every aspect of the output. For example, many users asked for help to reduce or simply change the space between every line of the output: while this could be accomplished via editing the CSS file of the theme, some users didn't know this and to avoid new requests of this type I added the options to control the space.
+The widget is very full of options so to let you control almost every aspect of the output. For example, many users asked for help to reduce or simply change the space between every line of the output: while this could be accomplished via editing the CSS file of the theme, some users didn't know this and to avoid new requests of this type I added the options to control the space.
 
 If you take a look at the options in the widget, it should be simple to understand and very self explanatory. Play with this options until you are satisfied with the results!
 
