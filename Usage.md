@@ -38,9 +38,7 @@ Take note that all the images you already uploaded won't have the newly defined 
 
 ## Floating the featured image ##
 
-The widget panel has a dropdown menu to make floating the image displayed:
-
-[[/images/floating.png|float|frame|align=left|alt=The floating menu]]
+[[/images/floating.png|float|frame|align=right|alt=The floating menu]]The widget panel has a dropdown menu to make floating the image displayed:
 
 If you select an option different than "Do not change", the widget will add the WordPress standard classes to the image. The class names are:
 
