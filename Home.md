@@ -2,12 +2,12 @@ Welcome to the posts-in-sidebar wiki!
 
 Posts in Sidebar is a plugin for WordPress and, once activated, it adds a new widget in your administration panel for widgets. Using this widget you'll be able to display a list of posts in your sidebar. The posts can be retrieved in various ways: using categories, tags, post formats, custom post types, and so on.
 
-# Index #
+## Index ##
 
 1. [Index of pages](https://github.com/aldolat/posts-in-sidebar/wiki/_pages)
 1. [Using the plugin](https://github.com/aldolat/posts-in-sidebar/wiki/Usage)
 
-# Screenshots #
+## Screenshots ##
 
 [[/images/widget-panel.png|frame|alt=The widget panel]]
 [[/images/screenshot-2.png|frame|alt=A simple output of the widget: title, excerpt and link to the entire archive.]]
