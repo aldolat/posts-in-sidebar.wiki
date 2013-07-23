@@ -94,7 +94,7 @@ The output of _Posts in Sidebar_ can be filtered (i.e. changed) in some points. 
 	pis_nopost_class
 	pis_noposts_class
 
-#### Adding a class ###
+#### Adding a single class ###
 
 To add a class to the current class of an HTML element, use a function like this:
 
@@ -119,7 +119,7 @@ To add multiple classes to the current class of an HTML element, use a function 
 
 This function will add the classes `class-1`, `class-2`, `class-3` to the class of the `p` HTML element of the categories section.
 
-### Hooks for all the classes ###
+### Hook for all the classes ###
 
 	pis_classes
 
