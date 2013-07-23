@@ -2,7 +2,7 @@
 
 Like other WordPress plugins, Posts in Sidebar can be installed via the WordPress dashboard. Look for _Posts in sidebar_, install it, and activate it.
 
-Once installed, the plugin will ad a new widget in the administration panel for widgets, like this:
+Once installed, the plugin will add a new widget in the administration panel for widgets, like this:
 
 [[/images/widget-panel.png|alt=The widget panel|align=center|frame]]
 
