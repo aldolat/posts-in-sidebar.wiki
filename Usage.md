@@ -94,7 +94,9 @@ The output of _Posts in Sidebar_ can be filtered (i.e. changed) in some points. 
 	pis_nopost_class
 	pis_noposts_class
 
-For example, to modify the output of the class, use a function like this:
+#### Adding a class ###
+
+To add a class to the current class of an HTML element, use a function like this:
 
 	// Add this filter to each li
 	function li_class() {
@@ -103,7 +105,19 @@ For example, to modify the output of the class, use a function like this:
 	}
 	add_filter( 'pis_li_class', 'li_class' );
 
-This filter will add the class "my-example-class" to the default.
+This filter will add the class "my-example-class" to the default class of every `li` HTML element.
+
+#### Adding multiple classes ####
+
+To add multiple classes to the current class of an HTML element, use a function like this:
+
+	function archive_class() {
+		$class = array( 'class-1', 'class-2', 'class-3' );
+		return $class;
+	}
+	add_filter( 'pis_categories_class', 'archive_class' );
+
+This function will add the classes `class-1`, `class-2`, `class-3` to the class of the `p` HTML element of the categories section.
 
 ### Hooks for all the classes ###
 
