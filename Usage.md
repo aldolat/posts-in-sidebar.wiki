@@ -18,23 +18,23 @@ Open the file `functions.php` via the WordPress dashboard, go to the end of the 
 
 	function my_featured_image_sizes() {
 		add_theme_support( 'post-thumbnails' );
-		add_image_size( 'pis_image_75_hardcrop', 75, 75, true );
-		add_image_size( 'pis_image_75_softcrop', 75, 75, false );
+		add_image_size( 'sidebar-75', 75, 75, true );
+		add_image_size( 'footer-400', 400, 300, false );
 	}
 	add_action( 'after_setup_theme', 'my_featured_image_sizes');
 
-The function `add_theme_support` add the support for the featured image and `add_image_size` adds the new image sizes. The second function has some values and let's explain them here:
+The function `add_theme_support` adds the support for the featured image and `add_image_size` adds the new image sizes. The second function has some values and let's explain them here:
 
-1. the first value is the name that will show up in the widget panel, so give him a descriptive but short name; use only underscores instead of spaces;
+1. the first value is the name that will show up in the widget panel, so give him a descriptive but short name; use only hyphens and/or underscores instead of spaces;
 1. the second value controls the width of the image;
 1. the third value of the image controls the height of the image;
-1. the fourth value controls if the image should be cropped in the dimension you provided (filling all the space, in this case a square of 75x75 pixels) or if the image should be fully displayed but inserted in a 75x75 square. More info [here](http://codex.wordpress.org/Function_Reference/add_image_size).
+1. the fourth value controls if the image should be cropped in a square of 75x75 pixels (filling all the space, `true` value) or if the image should be fully displayed but inserted in a 400x300 pixels rectangle (`false` value). More info [here](http://codex.wordpress.org/Function_Reference/add_image_size).
 
-Change the values `75` and `true`|`false` according your needs.
+Change the values `75`/`400`/`300` and `true`/`false` according to your needs.
 
 Save the file. Now go to your widget panel and the new size should be there.
 
-Take note that all the images you already uploaded won't have the newly defined sizes: only the new images you'll upload from now will have. To regenerate all the sizes for all the images, you can use a plugin like [Simple Image Sizes](http://wordpress.org/plugins/simple-image-sizes/). This plugin will help you on regenerate all the images at once or one by one.
+Take note that all the images you already uploaded won't have the newly defined sizes: only the new images you'll upload from now will have. To regenerate all the sizes for all the images, you can use a plugin like [Simple Image Sizes](http://wordpress.org/plugins/simple-image-sizes/). This plugin will help you on regenerate all the images at once or, if you want, one by one.
 
 ## Floating the featured image ##
 
