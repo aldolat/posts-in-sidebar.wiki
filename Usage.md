@@ -28,7 +28,7 @@ The function `add_theme_support` adds the support for the featured image and `ad
 1. the first value is the name that will show up in the widget panel, so give him a descriptive but short name; use only hyphens and/or underscores instead of spaces;
 1. the second value controls the width of the image;
 1. the third value of the image controls the height of the image;
-1. the fourth value controls if the image should be cropped in a square of 75x75 pixels (filling all the space, `true` value) or if the image should be fully displayed but inserted in a 400x300 pixels rectangle (`false` value). More info [here](http://codex.wordpress.org/Function_Reference/add_image_size).
+1. the fourth value controls if the image should be cropped in a square of 75x75 pixels (filling all the space, `true` value) or if the image should be fully displayed but inserted in a 400x300 pixels rectangle (the image is resized, `false` value). More info [here](http://codex.wordpress.org/Function_Reference/add_image_size) and [here](http://www.studiograsshopper.ch/web-development/wordpress-featured-images-add_image_size-resizing-and-cropping-demo/#media-size-options).
 
 Change the values `75`/`400`/`300` and `true`/`false` according to your needs.
 
