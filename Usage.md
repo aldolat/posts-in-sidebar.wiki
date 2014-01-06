@@ -4,7 +4,7 @@ Like other WordPress plugins, Posts in Sidebar can be installed via the WordPres
 
 Once installed, the plugin will add a new widget in the administration panel for widgets, like this:
 
-[[/images/widget-panel.png|alt=The widget panel|align=center|frame]]
+[[/images/screenshot-1.png|alt=The widget panel|align=center|frame]]
 
 The widget is very full of options so to let you control almost every aspect of the output. For example, many users asked for help to reduce or simply change the space between every line of the output: while this could be accomplished via editing the CSS file of the theme, some users didn't know this and to avoid new requests of this type I added the options to control the space.
 
