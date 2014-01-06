@@ -1,4 +1,4 @@
-## FAQ - Frequently Asked Questions ##
+## Frequently Asked Questions ##
 
 ### May I retrieve posts using category and tag? ###
 
