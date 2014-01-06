@@ -6,6 +6,7 @@ Posts in Sidebar is a plugin for WordPress and, once activated, it adds a new wi
 
 1. [Index of pages](https://github.com/aldolat/posts-in-sidebar/wiki/_pages)
 1. [Using the plugin](https://github.com/aldolat/posts-in-sidebar/wiki/Usage)
+1. [FAQ](https://github.com/aldolat/posts-in-sidebar/wiki/FAQ)
 
 ## Screenshots ##
 
