@@ -12,7 +12,9 @@ If you take a look at the options in the widget, it should be simple to understa
 
 ## Adding a custom image size ##
 
-[[/images/image_sizes.png|float|frame|alt=The image sizes menu|align=left]] With _Posts in Sidebar_ you can choose which size of the featured image the plugin should show. If none of the standard image size doesn't fit your needs, you can add the size you like editing the `functions.php` file of your current theme.
+[[/images/image_sizes.png|alt=The image sizes menu|align=center|frame]]
+
+With _Posts in Sidebar_ you can choose which size of the featured image the plugin should show. If none of the standard image size doesn't fit your needs, you can add the size you like editing the `functions.php` file of your current theme.
 
 Open the file `functions.php` via the WordPress dashboard, go to the end of the file, and look for this symbol: `?>`. If it is there, add the following lines before it; otherwise add these lines just at the end of the file:
 
@@ -38,7 +40,7 @@ Take note that all the images you already uploaded won't have the newly defined 
 
 ## Floating the featured image ##
 
-[[/images/floating.png|float|frame|align=right|alt=The floating menu]]The widget panel has a dropdown menu to make floating the image displayed:
+[[/images/floating.png|alt=The floating menu|align=center|frame]]The widget panel has a dropdown menu to make floating the image displayed:
 
 If you select an option different than "Do not change", the widget will add the WordPress standard classes to the image. The class names are:
 
