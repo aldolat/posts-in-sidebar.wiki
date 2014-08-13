@@ -1,0 +1,181 @@
+## The default options of the main function ##
+
+As of version 1.21, these are the default options of the main function:
+
+`$defaults = array(
+	'intro'               => '',
+	'post_type'           => 'post',
+	'posts_id'            => '',
+	'author'              => NULL,
+	'cat'                 => NULL,
+	'tag'                 => NULL,
+	'post_format'         => '',
+	'number'              => get_option( 'posts_per_page' ),
+	'orderby'             => 'date',
+	'order'               => 'DESC',
+	'exclude_current_post'=> false,
+	'post_not_in'         => '',
+	'cat_not_in'          => '',
+	'tag_not_in'          => '',
+	'offset_number'       => '',
+	'post_status'         => 'publish',
+	'post_meta_key'       => '',
+	'post_meta_val'       => '',
+	'ignore_sticky'       => false,
+	'display_title'       => true,
+	'link_on_title'       => true,
+	'arrow'               => false,
+	'display_image'       => false,
+	'image_size'          => 'thumbnail',
+	'image_align'         => 'no_change',
+	'image_before_title'  => false,
+	'excerpt'             => 'excerpt',
+	'exc_length'          => 20,
+	'the_more'            => __( 'Read more&hellip;', 'pis' ),
+	'exc_arrow'           => false,
+	'utility_after_title' => false,
+	'display_author'      => false,
+	'author_text'         => __( 'By', 'pis' ),
+	'linkify_author'      => false,
+	'display_date'        => false,
+	'date_text'           => __( 'Published on', 'pis' ),
+	'linkify_date'        => false,
+	'comments'            => false,
+	'comments_text'       => __( 'Comments:', 'pis' ),
+	'utility_sep'         => '|',
+	'categories'          => false,
+	'categ_text'          => __( 'Category:', 'pis' ),
+	'categ_sep'           => ',',
+	'tags'                => false,
+	'tags_text'           => __( 'Tags:', 'pis' ),
+	'hashtag'             => '#',
+	'tag_sep'             => '',
+	'custom_field'        => false,
+	'custom_field_txt'    => '',
+	'meta'                => '',
+	'custom_field_key'    => false,
+	'custom_field_sep'    => ':',
+	'archive_link'        => false,
+	'link_to'             => 'category',
+	'archive_text'        => __( 'Display all posts', 'pis' ),
+	'nopost_text'         => __( 'No posts yet.', 'pis' ),
+	'list_element'        => 'ul',
+	'remove_bullets'      => false,
+	'margin_unit'         => 'px',
+	'intro_margin'        => NULL,
+	'title_margin'        => NULL,
+	'side_image_margin'   => NULL,
+	'bottom_image_margin' => NULL,
+	'excerpt_margin'      => NULL,
+	'utility_margin'      => NULL,
+	'categories_margin'   => NULL,
+	'tags_margin'         => NULL,
+	'archive_margin'      => NULL,
+	'noposts_margin'      => NULL,
+	'cached'              => false,
+	'cache_time'          => 3600,
+	'widget_id'           => '',
+);`
+
+If you want to use the main function directly in your PHP files, you can use this form:
+
+`if ( function_exists( 'pis_posts_in_sidebar' ) ) {
+	$args = array(
+		'number'   => 3,
+		'comments' => true,
+		// Add here the other options to change.
+	);
+	pis_posts_in_sidebar( $args );
+}`
+
+## Filtering the output ##
+
+The output of _Posts in Sidebar_ can be filtered (i.e. changed) in some points. There are multiple hooks for filters added in the code.
+
+### Hooks for single classes ###
+
+	pis_intro_class
+	pis_ul_class
+	pis_li_class
+	pis_title_class
+	pis_title_link_class
+	pis_arrow_class
+	pis_excerpt_class
+	pis_thumbnail_link_class
+	pis_thumbnail_class
+	pis_arrow_class
+	pis_more_class
+	pis_utility_class
+	pis_author_class
+	pis_author_link_class
+	pis_separator_class
+	pis_date_class
+	pis_date_link_class
+	pis_comments_class
+	pis_categories_class
+	pis_tags_class
+	pis_archive_class
+	pis_archive_link_class
+	pis_nopost_class
+	pis_noposts_class
+
+#### Adding a single class ###
+
+To add a class to the current class of an HTML element, use a function like this:
+
+	// Add this filter to each li
+	function li_class() {
+		$class = 'my-example-class';
+		return $class;
+	}
+	add_filter( 'pis_li_class', 'li_class' );
+
+This filter will add the class "my-example-class" to the default class of every `li` HTML element.
+
+#### Adding multiple classes ####
+
+To add multiple classes to the current class of an HTML element, use a function like this:
+
+	function archive_class() {
+		$class = array( 'class-1', 'class-2', 'class-3' );
+		return $class;
+	}
+	add_filter( 'pis_categories_class', 'archive_class' );
+
+This function will add the classes `class-1`, `class-2`, `class-3` to the class of the `p` HTML element of the categories section.
+
+### Hook for all the classes ###
+
+	pis_classes
+
+To remove all the classes at once, add this function:
+
+	function remove_all_classes() {
+		$class = '';
+		return $class;
+	}
+	add_filter( 'pis_classes', 'remove_all_classes' );
+
+To change all the classes at once, add this function:
+
+	function change_all_classes() {
+		$class = 'class="my-example-class"';
+		return $class;
+	}
+	add_filter( 'pis_classes', 'change_all_classes' );
+
+Be aware that all the classes of all the HTML elements generated by this plugin will be changed.
+
+### Hooks for categories and tags list ###
+
+	pis_categories_list
+	pis_tags_list
+
+For example, to add a class to the categories and tags list, use this function:
+
+	function add_class_to_the_term_list( $list ) {
+	    $list = str_replace( '<a href', '<a class="my-class" href', $list );
+	    return $list;
+	}
+	add_filter( 'pis_categories_list', 'add_class_to_the_term_list' );
+	add_filter( 'pis_tags_list', 'add_class_to_the_term_list' );
