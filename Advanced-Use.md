@@ -1,6 +1,6 @@
 ## The default options of the main function ##
 
-As of version 1.21, these are the default options of the main function:
+As of version 1.21, these are the default options of the main function `pis_posts_in_sidebar()`:
 
 	$defaults = array(
 		'intro'               => '',
