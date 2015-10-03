@@ -236,26 +236,20 @@ You can use these options the customize the output of the shortcode.
 #### Taxonomies ####
 
 * `relation`
-
 * `taxonomy_aa`
 * `field_aa`
 * `terms_aa`
 * `operator_aa`
-
 * `relation_a`
-
 * `taxonomy_ab`
 * `field_ab`
 * `terms_ab`
 * `operator_ab`
-
 * `taxonomy_ba`
 * `field_ba`
 * `terms_ba`
 * `operator_ba`
-
 * `relation_b`
-
 * `taxonomy_bb`
 * `field_bb`
 * `terms_bb`
