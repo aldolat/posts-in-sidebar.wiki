@@ -322,170 +322,170 @@ You can use these options the customize the output of the shortcode.
 
 #### Posts retrieving ####
 
-* `post_type`: string
-* `posts_id`: integer
-* `author`: string
-* `author_in`: IDs, comma separated
-* `cat`: slugs, comma separated
-* `tag`: slugs, comma separated
-* `post_parent_in`: integer
-* `post_format`: string
-* `number`: 
-* `orderby`: 
-* `order`: 
-* `offset_number`: 
-* `post_status`: 
-* `post_meta_key`: 
-* `post_meta_val`: 
-* `search`: 
-* `ignore_sticky`: 
+* `post_type`
+* `posts_id`
+* `author`
+* `author_in`
+* `cat`
+* `tag`
+* `post_parent_in`
+* `post_format`
+* `number`
+* `orderby`
+* `order`
+* `offset_number`
+* `post_status`
+* `post_meta_key`
+* `post_meta_val`
+* `search`
+* `ignore_sticky`
 
 #### Taxonomies ####
 
-* `relation`: 
-* `taxonomy_aa`: 
-* `field_aa`: 
-* `terms_aa`: 
-* `operator_aa`: 
-* `relation_a`: 
-* `taxonomy_ab`: 
-* `field_ab`: 
-* `terms_ab`: 
-* `operator_ab`: 
-* `taxonomy_ba`: 
-* `field_ba`: 
-* `terms_ba`: 
-* `operator_ba`: 
-* `relation_b`: 
-* `taxonomy_bb`: 
-* `field_bb`: 
-* `terms_bb`: 
-* `operator_bb`: 
+* `relation`
+* `taxonomy_aa`
+* `field_aa`
+* `terms_aa`
+* `operator_aa`
+* `relation_a`
+* `taxonomy_ab`
+* `field_ab`
+* `terms_ab`
+* `operator_ab`
+* `taxonomy_ba`
+* `field_ba`
+* `terms_ba`
+* `operator_ba`
+* `relation_b`
+* `taxonomy_bb`
+* `field_bb`
+* `terms_bb`
+* `operator_bb`
 
 #### Date query ####
 
-* `date_year`: 
-* `date_month`: 
-* `date_week`: 
-* `date_day`: 
-* `date_hour`: 
-* `date_minute`: 
-* `date_second`: 
-* `date_after_year`: 
-* `date_after_month`: 
-* `date_after_day`: 
-* `date_before_year`: 
-* `date_before_month`: 
-* `date_before_day`: 
-* `date_inclusive`: 
-* `date_column`: 
+* `date_year`
+* `date_month`
+* `date_week`
+* `date_day`
+* `date_hour`
+* `date_minute`
+* `date_second`
+* `date_after_year`
+* `date_after_month`
+* `date_after_day`
+* `date_before_year`
+* `date_before_month`
+* `date_before_day`
+* `date_inclusive`
+* `date_column`
 
 #### Posts exclusion ####
 
-* `author_not_in`: 
-* `exclude_current_post`: 
-* `post_not_in`: 
-* `cat_not_in`: 
-* `tag_not_in`: 
-* `post_parent_not_in`: 
+* `author_not_in`
+* `exclude_current_post`
+* `post_not_in`
+* `cat_not_in`
+* `tag_not_in`
+* `post_parent_not_in`
 
 #### The title of the post ####
 
-* `display_title`: 
-* `link_on_title`: 
-* `arrow`: 
+* `display_title`
+* `link_on_title`
+* `arrow`
 
 #### The featured image of the post ####
 
-* `display_image`: 
-* `image_size`: 
-* `image_align`: 
-* `image_before_title`: 
-* `image_link`: 
-* `custom_image_url`: 
-* `custom_img_no_thumb`: 
+* `display_image`
+* `image_size`
+* `image_align`
+* `image_before_title`
+* `image_link`
+* `custom_image_url`
+* `custom_img_no_thumb`
 
 #### The text of the post ####
 
-* `excerpt`: 
-* `exc_length`: 
-* `the_more`: 
-* `exc_arrow`: 
+* `excerpt`
+* `exc_length`
+* `the_more`
+* `exc_arrow`
 
 #### Author, date and comments ####
 
-* `display_author`: 
-* `author_text`: 
-* `linkify_author`: 
-* `display_date`: 
-* `date_text`: 
-* `linkify_date`: 
-* `comments`: 
-* `comments_text`: 
-* `utility_sep`: 
-* `utility_after_title`: 
+* `display_author`
+* `author_text`
+* `linkify_author`
+* `display_date`
+* `date_text`
+* `linkify_date`
+* `comments`
+* `comments_text`
+* `utility_sep`
+* `utility_after_title`
 
 #### The categories of the post ####
 
-* `categories`: 
-* `categ_text`: 
-* `categ_sep`: 
+* `categories`
+* `categ_text`
+* `categ_sep`
 
 #### The tags of the post ####
 
-* `tags`: 
-* `tags_text`: 
-* `hashtag`: 
-* `tag_sep`: 
+* `tags`
+* `tags_text`
+* `hashtag`
+* `tag_sep`
 
 #### The custom taxonomies of the post ####
 
-* `display_custom_tax`: 
-* `term_hashtag`: 
-* `term_sep`: 
+* `display_custom_tax`
+* `term_hashtag`
+* `term_sep`
 
 #### The custom field ####
 
-* `custom_field`: 
-* `custom_field_txt`: 
-* `meta`: 
-* `custom_field_key`: 
-* `custom_field_sep`: 
+* `custom_field`
+* `custom_field_txt`
+* `meta`
+* `custom_field_key`
+* `custom_field_sep`
 
 #### The link to the archive ####
 
-* `archive_link`: 
-* `link_to`: 
-* `archive_text`: 
+* `archive_link`
+* `link_to`
+* `archive_text`
 
 #### When no posts found ####
 
-* `nopost_text`: 
+* `nopost_text`
 
 #### Styles ####
 
-* `margin_unit`: 
-* `intro_margin`: 
-* `title_margin`: 
-* `side_image_margin`: 
-* `bottom_image_margin`: 
-* `excerpt_margin`: 
-* `utility_margin`: 
-* `categories_margin`: 
-* `tags_margin`: 
-* `terms_margin`: 
-* `custom_field_margin`: 
-* `archive_margin`: 
-* `noposts_margin`: 
-* `custom_styles`: 
+* `margin_unit`
+* `intro_margin`
+* `title_margin`
+* `side_image_margin`
+* `bottom_image_margin`
+* `excerpt_margin`
+* `utility_margin`
+* `categories_margin`
+* `tags_margin`
+* `terms_margin`
+* `custom_field_margin`
+* `archive_margin`
+* `noposts_margin`
+* `custom_styles`
 
 #### Extras ####
 
-* `list_element`: 
-* `remove_bullets`: 
+* `list_element`
+* `remove_bullets`
 
 #### Debug ####
 
-* `debug_query`: 
-* `debug_params`: 
-* `debug_query_number`: 
+* `debug_query`
+* `debug_params`
+* `debug_query_number`
