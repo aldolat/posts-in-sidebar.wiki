@@ -3,64 +3,157 @@
 As of version 1.21, these are the default options of the main function `pis_posts_in_sidebar()`:
 
 	$defaults = array(
+		// The custom container class
+		'container_class'     => '',
+
+		// The title of the widget
+		'title'               => __( 'Posts', 'posts-in-sidebar' ),
+		'title_link'          => '',
 		'intro'               => '',
+
+		// Posts retrieving
 		'post_type'           => 'post',
 		'posts_id'            => '',
-		'author'              => NULL,
-		'cat'                 => NULL,
-		'tag'                 => NULL,
+		'author'              => '',
+		'author_in'           => '',
+		'cat'                 => '',
+		'tag'                 => '',
+		'post_parent_in'      => '',
 		'post_format'         => '',
 		'number'              => get_option( 'posts_per_page' ),
 		'orderby'             => 'date',
 		'order'               => 'DESC',
-		'exclude_current_post'=> false,
-		'post_not_in'         => '',
-		'cat_not_in'          => '',
-		'tag_not_in'          => '',
 		'offset_number'       => '',
 		'post_status'         => 'publish',
 		'post_meta_key'       => '',
 		'post_meta_val'       => '',
+		'search'              => NULL,
 		'ignore_sticky'       => false,
+
+		// Taxonomies
+		'relation'            => '',
+
+		'taxonomy_aa'         => '',
+		'field_aa'            => 'slug',
+		'terms_aa'            => '',
+		'operator_aa'         => 'IN',
+
+		'relation_a'          => '',
+
+		'taxonomy_ab'         => '',
+		'field_ab'            => 'slug',
+		'terms_ab'            => '',
+		'operator_ab'         => 'IN',
+
+		'taxonomy_ba'         => '',
+		'field_ba'            => 'slug',
+		'terms_ba'            => '',
+		'operator_ba'         => 'IN',
+
+		'relation_b'          => '',
+
+		'taxonomy_bb'         => '',
+		'field_bb'            => 'slug',
+		'terms_bb'            => '',
+		'operator_bb'         => 'IN',
+
+		// Date query
+		'date_year'           => '',
+		'date_month'          => '',
+		'date_week'           => '',
+		'date_day'            => '',
+		'date_hour'           => '',
+		'date_minute'         => '',
+		'date_second'         => '',
+		'date_after_year'     => '',
+		'date_after_month'    => '',
+		'date_after_day'      => '',
+		'date_before_year'    => '',
+		'date_before_month'   => '',
+		'date_before_day'     => '',
+		'date_inclusive'      => false,
+		'date_column'         => '',
+
+		// Posts exclusion
+		'author_not_in'       => '',
+		'exclude_current_post'=> false,
+		'post_not_in'         => '',
+		'cat_not_in'          => '',
+		'tag_not_in'          => '',
+		'post_parent_not_in'  => '',
+
+		// The title of the post
 		'display_title'       => true,
 		'link_on_title'       => true,
 		'arrow'               => false,
+
+		// The featured image of the post
 		'display_image'       => false,
 		'image_size'          => 'thumbnail',
 		'image_align'         => 'no_change',
 		'image_before_title'  => false,
+		'image_link'          => '',
+		'custom_image_url'    => '',
+		'custom_img_no_thumb' => true,
+
+		// The text of the post
 		'excerpt'             => 'excerpt',
 		'exc_length'          => 20,
-		'the_more'            => __( 'Read more&hellip;', 'pis' ),
+		'the_more'            => __( 'Read more&hellip;', 'posts-in-sidebar' ),
 		'exc_arrow'           => false,
-		'utility_after_title' => false,
+
+		// Author, date and comments
 		'display_author'      => false,
-		'author_text'         => __( 'By', 'pis' ),
+		'author_text'         => __( 'By', 'posts-in-sidebar' ),
 		'linkify_author'      => false,
+		'gravatar_display'    => false,
+		'gravatar_size'       => 32,
+		'gravatar_default'    => '',
+		'gravatar_position'   => 'next_author',
 		'display_date'        => false,
-		'date_text'           => __( 'Published on', 'pis' ),
+		'date_text'           => __( 'Published on', 'posts-in-sidebar' ),
 		'linkify_date'        => false,
 		'comments'            => false,
-		'comments_text'       => __( 'Comments:', 'pis' ),
+		'comments_text'       => __( 'Comments:', 'posts-in-sidebar' ),
+		'linkify_comments'    => true,
 		'utility_sep'         => '|',
+		'utility_after_title' => false,
+
+		// The categories of the post
 		'categories'          => false,
-		'categ_text'          => __( 'Category:', 'pis' ),
+		'categ_text'          => __( 'Category:', 'posts-in-sidebar' ),
 		'categ_sep'           => ',',
+
+		// The tags of the post
 		'tags'                => false,
-		'tags_text'           => __( 'Tags:', 'pis' ),
+		'tags_text'           => __( 'Tags:', 'posts-in-sidebar' ),
 		'hashtag'             => '#',
 		'tag_sep'             => '',
+
+		// The custom taxonomies of the post
+		'display_custom_tax'  => false,
+		'term_hashtag'        => '',
+		'term_sep'            => ',',
+
+		// The custom field
 		'custom_field'        => false,
 		'custom_field_txt'    => '',
 		'meta'                => '',
 		'custom_field_key'    => false,
 		'custom_field_sep'    => ':',
+
+		// The link to the archive
 		'archive_link'        => false,
 		'link_to'             => 'category',
-		'archive_text'        => __( 'Display all posts', 'pis' ),
-		'nopost_text'         => __( 'No posts yet.', 'pis' ),
-		'list_element'        => 'ul',
-		'remove_bullets'      => false,
+		'tax_name'            => '',
+		'tax_term_name'       => '',
+		'archive_text'        => __( 'Display all posts', 'posts-in-sidebar' ),
+
+		// When no posts found
+		'nopost_text'         => __( 'No posts yet.', 'posts-in-sidebar' ),
+		'hide_widget'         => false,
+
+		// Styles
 		'margin_unit'         => 'px',
 		'intro_margin'        => NULL,
 		'title_margin'        => NULL,
@@ -70,11 +163,25 @@ As of version 1.21, these are the default options of the main function `pis_post
 		'utility_margin'      => NULL,
 		'categories_margin'   => NULL,
 		'tags_margin'         => NULL,
+		'terms_margin'        => NULL,
+		'custom_field_margin' => NULL,
 		'archive_margin'      => NULL,
 		'noposts_margin'      => NULL,
+		'custom_styles'       => '',
+
+		// Extras
+		'list_element'        => 'ul',
+		'remove_bullets'      => false,
+
+		// Cache
 		'cached'              => false,
 		'cache_time'          => 3600,
 		'widget_id'           => '',
+
+		// Debug
+		'debug_query'         => false,
+		'debug_params'        => false,
+		'debug_query_number'  => false,
 	);
 
 If you want to use the main function directly in your PHP files, you can use this form:
