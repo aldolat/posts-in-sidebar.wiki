@@ -12,12 +12,12 @@ As of version 1.21, these are the default options of the main function `pis_post
 		'intro'               => '',
 
 		// Posts retrieving
-		'post_type'           => 'post',
-		'posts_id'            => '',
-		'author'              => '',
-		'author_in'           => '',
-		'cat'                 => '',
-		'tag'                 => '',
+		'post_type'           => 'post',    // post, page, attachment, or any custom post type
+		'posts_id'            => '',        // Post/Pages IDs, comma separated
+		'author'              => '',        // Author nicename
+		'author_in'           => '',        // Author IDs
+		'cat'                 => '',        // Category slugs, comma separated
+		'tag'                 => '',        // Tag slugs, comma separated
 		'post_parent_in'      => '',
 		'post_format'         => '',
 		'number'              => get_option( 'posts_per_page' ),
@@ -27,8 +27,16 @@ As of version 1.21, these are the default options of the main function `pis_post
 		'post_status'         => 'publish',
 		'post_meta_key'       => '',
 		'post_meta_val'       => '',
+		/* The 's' (search) parameter must be not declared or must be empty
+		 * otherwise it will break sticky posts.
+		 */
 		'search'              => NULL,
 		'ignore_sticky'       => false,
+		/* This is the category of the single post
+		 * where we'll get posts from.
+		 */
+		'get_from_same_cat'   => false,
+		'title_same_cat'      => '',
 
 		// Taxonomies
 		'relation'            => '',
@@ -78,13 +86,14 @@ As of version 1.21, these are the default options of the main function `pis_post
 		'author_not_in'       => '',
 		'exclude_current_post'=> false,
 		'post_not_in'         => '',
-		'cat_not_in'          => '',
-		'tag_not_in'          => '',
+		'cat_not_in'          => '',        // Category ID, comma separated
+		'tag_not_in'          => '',        // Tag ID, comma separated
 		'post_parent_not_in'  => '',
 
 		// The title of the post
 		'display_title'       => true,
 		'link_on_title'       => true,
+		'title_tooltip'       => __( 'Permalink to', 'posts-in-sidebar' ),
 		'arrow'               => false,
 
 		// The featured image of the post
@@ -97,8 +106,8 @@ As of version 1.21, these are the default options of the main function `pis_post
 		'custom_img_no_thumb' => true,
 
 		// The text of the post
-		'excerpt'             => 'excerpt',
-		'exc_length'          => 20,
+		'excerpt'             => 'excerpt', // can be "full_content", "rich_content", "content", "more_excerpt", "excerpt", "none"
+		'exc_length'          => 20,        // In words
 		'the_more'            => __( 'Read more&hellip;', 'posts-in-sidebar' ),
 		'exc_arrow'           => false,
 
@@ -113,6 +122,9 @@ As of version 1.21, these are the default options of the main function `pis_post
 		'display_date'        => false,
 		'date_text'           => __( 'Published on', 'posts-in-sidebar' ),
 		'linkify_date'        => false,
+		'display_mod_date'    => false,
+		'mod_date_text'       => __( 'Modified on', 'posts-in-sidebar' ),
+		'linkify_mod_date'    => false,
 		'comments'            => false,
 		'comments_text'       => __( 'Comments:', 'posts-in-sidebar' ),
 		'linkify_comments'    => true,
@@ -139,6 +151,8 @@ As of version 1.21, these are the default options of the main function `pis_post
 		'custom_field'        => false,
 		'custom_field_txt'    => '',
 		'meta'                => '',
+		'custom_field_count'  => '',  // In characters.
+		'custom_field_hellip' => '&hellip;',
 		'custom_field_key'    => false,
 		'custom_field_sep'    => ':',
 
@@ -292,9 +306,11 @@ For example, to add a class to the categories and tags list, use this function:
 As of version 3.0 the plugin sports a shortcode. The shortcode supports the full range of options as the widget.
 Here is a list of examples.
 
-### Display a list of recent posts ###
+### Display a list of n recent posts ###
 
 	[pissc]
+
+where `n` is the number of posts inserted in "Blog pages show at most" located in your Dashboard > Settings > Reading Settings.
 
 ### Display the three most recent posts ###
 
