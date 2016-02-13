@@ -347,7 +347,7 @@ You can use these options the customize the output of the shortcode.
 #### Posts retrieving ####
 
 **post_type**
-Specify the post type to retrieve. Options:
+ Specify the post type to retrieve. Options:
 
 * `any` - Any type of post.
 * `post`
