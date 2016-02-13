@@ -346,7 +346,7 @@ You can use these options the customize the output of the shortcode.
 
 #### Posts retrieving ####
 
-**post_type**
+**post_type**  
  Specify the post type to retrieve. Accepted values:
 
 * `any` - Any type of post.
@@ -358,22 +358,22 @@ or any other custom post type.
 
 	[pissc post_type="page"]
 
-**posts_id**
+**posts_id**  
 Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example:
 
 	[pissc posts_id=5,29,134]
 
-**author**
+**author**  
 Specify the author nicename.
 
 	[pissc author="johndoe"]
 
-**author_in**
+**author_in**  
 Specify the author ID. This option supports multiple IDs comma separated, for example:
 
 	[pissc author_in=3,7,15]
 
-**cat**
+**cat**  
 Specify the category slug. This option supports multiple slugs comma separated, for example:
 
 	[pissc cat="staff,news,our-works"]
@@ -382,7 +382,7 @@ To display posts that have all of the categories, use `+` (a plus) between terms
 
 	[pissc cat="staff+news+our-works"]
 
-**tag**
+**tag**  
 Specify the tag slug. This option supports multiple slugs comma separated, for example:
 
 	[pissc tag="staff,news,our-works"]
@@ -391,22 +391,22 @@ To display posts that have all of the tags, use `+` (a plus) between terms, for 
 
 	[pissc cat="staff+news+our-works"]
 
-**post_parent_in**
+**post_parent_in**  
 Specify the ID of the post parent of other posts. This option supports multiple IDs comma separated, for example:
 
 	[pissc post_parent_in=3,7,15]
 
-**post_format**
+**post_format**  
 Specify the post format of the posts to retrieve.
 
 	[pissc post_format="image"]
 
-**number**
+**number**  
 Specify the number of posts to retrieve.
 
 	[pissc number=3]
 
-**orderby**
+**orderby**  
 Specify the order of the retrieved posts. Accepted values:
 
 * `id` - Order posts by IDs.
@@ -423,277 +423,277 @@ Specify the order of the retrieved posts. Accepted values:
 * `meta_value_num` - Order by meta value if value is numeric.
 * `post__in` - Preserve post ID order given in the `posts_id` option.
 
-**order**
+**order**  
 Specify the ascending or descending order of the 'orderby' option. Accepted values:
 
 * `ASC` - Ascending order. The default option.
 * `DESC` - Descending order.
 
-**offset_number**
+**offset_number**  
 
-**post_status**
+**post_status**  
 
-**post_meta_key**
+**post_meta_key**  
 
-**post_meta_val**
+**post_meta_val**  
 
-**search**
+**search**  
 
-**ignore_sticky**
+**ignore_sticky**  
 
 
 
 #### Taxonomies ####
 
-**relation**
+**relation**  
 
-**taxonomy_aa**
+**taxonomy_aa**  
 
-**field_aa**
+**field_aa**  
 
-**terms_aa**
+**terms_aa**  
 
-**operator_aa**
+**operator_aa**  
 
-**relation_a**
+**relation_a**  
 
-**taxonomy_ab**
+**taxonomy_ab**  
 
-**field_ab**
+**field_ab**  
 
-**terms_ab**
+**terms_ab**  
 
-**operator_ab**
+**operator_ab**  
 
-**taxonomy_ba**
+**taxonomy_ba**  
 
-**field_ba**
+**field_ba**  
 
-**terms_ba**
+**terms_ba**  
 
-**operator_ba**
+**operator_ba**  
 
-**relation_b**
+**relation_b**  
 
-**taxonomy_bb**
+**taxonomy_bb**  
 
-**field_bb**
+**field_bb**  
 
-**terms_bb**
+**terms_bb**  
 
-**operator_bb**
+**operator_bb**  
 
 #### Date query ####
 
-**date_year**
+**date_year**  
 
-**date_month**
+**date_month**  
 
-**date_week**
+**date_week**  
 
-**date_day**
+**date_day**  
 
-**date_hour**
+**date_hour**  
 
-**date_minute**
+**date_minute**  
 
-**date_second**
+**date_second**  
 
-**date_after_year**
+**date_after_year**  
 
-**date_after_month**
+**date_after_month**  
 
-**date_after_day**
+**date_after_day**  
 
-**date_before_year**
+**date_before_year**  
 
-**date_before_month**
+**date_before_month**  
 
-**date_before_day**
+**date_before_day**  
 
-**date_inclusive**
+**date_inclusive**  
 
-**date_column**
+**date_column**  
 
 
 #### Posts exclusion ####
 
-**author_not_in**
+**author_not_in**  
 
-**exclude_current_post**
+**exclude_current_post**  
 
-**post_not_in**
+**post_not_in**  
 
-**cat_not_in**
+**cat_not_in**  
 
-**tag_not_in**
+**tag_not_in**  
 
-**post_parent_not_in**
+**post_parent_not_in**  
 
 
 #### The title of the post ####
 
-**display_title**
-**link_on_title**
-**title_tooltip**
-**arrow**
+**display_title**  
+**link_on_title**  
+**title_tooltip**  
+**arrow**  
 
 #### The featured image of the post ####
 
-**display_image**
+**display_image**  
 
-**image_size**
+**image_size**  
 
-**image_align**
+**image_align**  
 
-**image_before_title**
+**image_before_title**  
 
-**image_link**
+**image_link**  
 
-**custom_image_url**
+**custom_image_url**  
 
-**custom_img_no_thumb**
+**custom_img_no_thumb**  
 
 
 #### The text of the post ####
 
-**excerpt**
-**exc_length**
-**the_more**
-**exc_arrow**
+**excerpt**  
+**exc_length**  
+**the_more**  
+**exc_arrow**  
 
 #### Author, date and comments ####
 
-**display_author**
+**display_author**  
 
-**author_text**
+**author_text**  
 
-**linkify_author**
+**linkify_author**  
 
-**gravatar_display**
+**gravatar_display**  
 
-**gravatar_size**
+**gravatar_size**  
 
-**gravatar_default**
+**gravatar_default**  
 
-**gravatar_position**
+**gravatar_position**  
 
-**display_date**
+**display_date**  
 
-**date_text**
+**date_text**  
 
-**linkify_date**
+**linkify_date**  
 
-**display_mod_date**
+**display_mod_date**  
 
-**mod_date_text**
+**mod_date_text**  
 
-**linkify_mod_date**
+**linkify_mod_date**  
 
-**comments**
+**comments**  
 
-**comments_text**
+**comments_text**  
 
-**linkify_comments**
+**linkify_comments**  
 
-**utility_sep**
+**utility_sep**  
 
-**utility_after_title**
+**utility_after_title**  
 
 
 #### The categories of the post ####
 
-**categories**
-**categ_text**
-**categ_sep**
+**categories**  
+**categ_text**  
+**categ_sep**  
 
 #### The tags of the post ####
 
-**tags**
-**tags_text**
-**hashtag**
-**tag_sep**
+**tags**  
+**tags_text**  
+**hashtag**  
+**tag_sep**  
 
 #### The custom taxonomies of the post ####
 
-**display_custom_tax**
-**term_hashtag**
-**term_sep**
+**display_custom_tax**  
+**term_hashtag**  
+**term_sep**  
 
 #### The custom field ####
 
-**custom_field**
+**custom_field**  
 
-**custom_field_txt**
+**custom_field_txt**  
 
-**meta**
+**meta**  
 
-**custom_field_count**
+**custom_field_count**  
 
-**custom_field_hellip**
+**custom_field_hellip**  
 
-**custom_field_key**
+**custom_field_key**  
 
-**custom_field_sep**
+**custom_field_sep**  
 
 
 #### The link to the archive ####
 
-**archive_link**
+**archive_link**  
 
-**link_to**
+**link_to**  
 
-**tax_name**
+**tax_name**  
 
-**tax_term_name**
+**tax_term_name**  
 
-**archive_text**
+**archive_text**  
 
 
 #### When no posts found ####
 
-**nopost_text**
+**nopost_text**  
 
 #### Styles ####
 
-**margin_unit**
+**margin_unit**  
 
-**intro_margin**
+**intro_margin**  
 
-**title_margin**
+**title_margin**  
 
-**side_image_margin**
+**side_image_margin**  
 
-**bottom_image_margin**
+**bottom_image_margin**  
 
-**excerpt_margin**
+**excerpt_margin**  
 
-**utility_margin**
+**utility_margin**  
 
-**categories_margin**
+**categories_margin**  
 
-**tags_margin**
+**tags_margin**  
 
-**terms_margin**
+**terms_margin**  
 
-**custom_field_margin**
+**custom_field_margin**  
 
-**archive_margin**
+**archive_margin**  
 
-**noposts_margin**
+**noposts_margin**  
 
 
 #### Extras ####
 
-**list_element**
+**list_element**  
 
-**remove_bullets**
+**remove_bullets**  
 
 
 #### Debug ####
 
-**debug_query**
+**debug_query**  
 
-**debug_params**
+**debug_params**  
 
-**debug_query_number**
+**debug_query_number**  
