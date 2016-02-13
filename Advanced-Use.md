@@ -359,7 +359,9 @@ or any other custom post type.
 **posts_id**
 Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example:
 
-   posts_id=5,29,134
+```
+posts_id=5,29,134
+```
 
 **author**
 **author_in**
