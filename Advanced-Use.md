@@ -397,7 +397,7 @@ Specify the ID of the post parent of other posts. This option supports multiple 
 	[pissc post_parent_in=3,7,15]
 
 **post_format**  
-Specify the post format of the posts to retrieve.
+Specify the post format of the posts to retrieve. The post formats list is defined by the theme in use.
 
 	[pissc post_format="image"]
 
@@ -405,6 +405,8 @@ Specify the post format of the posts to retrieve.
 Specify the number of posts to retrieve.
 
 	[pissc number=3]
+
+A value of `-1` will show all the posts.
 
 **orderby**  
 Specify the order of the retrieved posts. Accepted values:
@@ -421,7 +423,7 @@ Specify the order of the retrieved posts. Accepted values:
 * `menu_order` - Order by Page Order.
 * `meta_value` - Order by meta value.
 * `meta_value_num` - Order by meta value if value is numeric.
-* `post__in` - Preserve post ID order given in the `posts_id` option.
+* `post__in` - Preserve post ID order given in the `posts_id` option (see above).
 
 **order**  
 Specify the ascending or descending order of the 'orderby' option. Accepted values:
@@ -430,8 +432,23 @@ Specify the ascending or descending order of the 'orderby' option. Accepted valu
 * `DESC` - Descending order.
 
 **offset_number**  
+Specify the number of post to displace or pass over. The 'offset' parameter is ignored when `number=-1` (show all posts) is used.
+
+	[pissc offset_number=5]
 
 **post_status**  
+Specify the post status of the posts to retrieve. Possible values:
+
+* `publish` - Viewable by everyone. The default option.
+* `future` - Scheduled to be published in a future date.
+* `draft` - Incomplete post viewable by anyone with proper user level.
+* `pending` - Awaiting a user with the publish_posts capability (typically a user assigned the Editor role) to publish.
+* `private` - Viewable only to WordPress users at Administrator level.
+* `trash` - Posts in the Trash are assigned the trash status.
+* `auto-draft` - Revisions that WordPress saves automatically while you are editing.
+* `inherit` - Used with a child post (such as Attachments and Revisions) to determine the actual status from the parent post.
+
+Plugins and themes can define other post statuses.
 
 **post_meta_key**  
 
