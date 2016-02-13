@@ -357,7 +357,9 @@ You can use these options the customize the output of the shortcode.
 or any other custom post type.
 
 **posts_id**
-Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example `5, 29, 134`.
+Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example:
+
+`posts_id=5,29,134`
 
 **author**
 **author_in**
