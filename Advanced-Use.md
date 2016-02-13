@@ -312,202 +312,215 @@ For example, to add a class to the categories and tags list, use this function:
 As of version 3.0 the plugin sports a shortcode. The shortcode supports the full range of options as the widget.
 Here is a list of examples.
 
-### Display a list of n recent posts ###
+### Usage ###
+
+#### Display a list of n recent posts ####
 
 	[pissc]
 
 where `n` is the number of posts inserted in "Blog pages show at most" located in your Dashboard > Settings > Reading Settings.
 
-### Display the three most recent posts ###
+#### Display the three most recent posts ####
 
 	[pissc number=3]
 
-### Display the three most recent posts while ignoring the sticky posts ###
+#### Display the three most recent posts while ignoring the sticky posts ####
 
 	[pissc number=3 ignore_sticky=1]
 
-### Display the three most recent posts from the "markup" category and display categories and tags of the posts ###
+#### Display the three most recent posts from the "markup" category and display categories and tags of the posts ####
 
 	[pissc number=3 cat="markup" categories=1 tags=1]
 
-### Display the three most recent posts from the "markup" category and customize the "Read more" link text ###
+#### Display the three most recent posts from the "markup" category and customize the "Read more" link text ####
 
 	[pissc number=3 cat="markup" the_more="Read the full post &rarr;"]
 
-### Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard) ####
+#### Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard) ####
 
 	[pissc post_type=books number=2 display_custom_tax=1 categories=1 tags=1]
 
-### The full set of options ###
+### Options ###
 
 You can use these options the customize the output of the shortcode.
 
 #### Posts retrieving ####
 
-* `post_type`
-* `posts_id`
-* `author`
-* `author_in`
-* `cat`
-* `tag`
-* `post_parent_in`
-* `post_format`
-* `number`
-* `orderby`
-* `order`
-* `offset_number`
-* `post_status`
-* `post_meta_key`
-* `post_meta_val`
-* `search`
-* `ignore_sticky`
+**post_type**
+Specify the post type to retrieve. Options:
+
+* `any` - Any type of post.
+* `post`
+* `page`
+* `attachment`
+
+or any other custom post type.
+
+**posts_id**
+Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example `5, 29, 134`.
+
+**author**
+**author_in**
+**cat**
+**tag**
+**post_parent_in**
+**post_format**
+**number**
+**orderby**
+**order**
+**offset_number**
+**post_status**
+**post_meta_key**
+**post_meta_val**
+**search**
+**ignore_sticky**
 
 #### Taxonomies ####
 
-* `relation`
-* `taxonomy_aa`
-* `field_aa`
-* `terms_aa`
-* `operator_aa`
-* `relation_a`
-* `taxonomy_ab`
-* `field_ab`
-* `terms_ab`
-* `operator_ab`
-* `taxonomy_ba`
-* `field_ba`
-* `terms_ba`
-* `operator_ba`
-* `relation_b`
-* `taxonomy_bb`
-* `field_bb`
-* `terms_bb`
-* `operator_bb`
+**relation**
+**taxonomy_aa**
+**field_aa**
+**terms_aa**
+**operator_aa**
+**relation_a**
+**taxonomy_ab**
+**field_ab**
+**terms_ab**
+**operator_ab**
+**taxonomy_ba**
+**field_ba**
+**terms_ba**
+**operator_ba**
+**relation_b**
+**taxonomy_bb**
+**field_bb**
+**terms_bb**
+**operator_bb**
 
 #### Date query ####
 
-* `date_year`
-* `date_month`
-* `date_week`
-* `date_day`
-* `date_hour`
-* `date_minute`
-* `date_second`
-* `date_after_year`
-* `date_after_month`
-* `date_after_day`
-* `date_before_year`
-* `date_before_month`
-* `date_before_day`
-* `date_inclusive`
-* `date_column`
+**date_year**
+**date_month**
+**date_week**
+**date_day**
+**date_hour**
+**date_minute**
+**date_second**
+**date_after_year**
+**date_after_month**
+**date_after_day**
+**date_before_year**
+**date_before_month**
+**date_before_day**
+**date_inclusive**
+**date_column**
 
 #### Posts exclusion ####
 
-* `author_not_in`
-* `exclude_current_post`
-* `post_not_in`
-* `cat_not_in`
-* `tag_not_in`
-* `post_parent_not_in`
+**author_not_in**
+**exclude_current_post**
+**post_not_in**
+**cat_not_in**
+**tag_not_in**
+**post_parent_not_in**
 
 #### The title of the post ####
 
-* `display_title`
-* `link_on_title`
-* `arrow`
+**display_title**
+**link_on_title**
+**arrow**
 
 #### The featured image of the post ####
 
-* `display_image`
-* `image_size`
-* `image_align`
-* `image_before_title`
-* `image_link`
-* `custom_image_url`
-* `custom_img_no_thumb`
+**display_image**
+**image_size**
+**image_align**
+**image_before_title**
+**image_link**
+**custom_image_url**
+**custom_img_no_thumb**
 
 #### The text of the post ####
 
-* `excerpt`
-* `exc_length`
-* `the_more`
-* `exc_arrow`
+**excerpt**
+**exc_length**
+**the_more**
+**exc_arrow**
 
 #### Author, date and comments ####
 
-* `display_author`
-* `author_text`
-* `linkify_author`
-* `display_date`
-* `date_text`
-* `linkify_date`
-* `comments`
-* `comments_text`
-* `utility_sep`
-* `utility_after_title`
+**display_author**
+**author_text**
+**linkify_author**
+**display_date**
+**date_text**
+**linkify_date**
+**comments**
+**comments_text**
+**utility_sep**
+**utility_after_title**
 
 #### The categories of the post ####
 
-* `categories`
-* `categ_text`
-* `categ_sep`
+**categories**
+**categ_text**
+**categ_sep**
 
 #### The tags of the post ####
 
-* `tags`
-* `tags_text`
-* `hashtag`
-* `tag_sep`
+**tags**
+**tags_text**
+**hashtag**
+**tag_sep**
 
 #### The custom taxonomies of the post ####
 
-* `display_custom_tax`
-* `term_hashtag`
-* `term_sep`
+**display_custom_tax**
+**term_hashtag**
+**term_sep**
 
 #### The custom field ####
 
-* `custom_field`
-* `custom_field_txt`
-* `meta`
-* `custom_field_key`
-* `custom_field_sep`
+**custom_field**
+**custom_field_txt**
+**meta**
+**custom_field_key**
+**custom_field_sep**
 
 #### The link to the archive ####
 
-* `archive_link`
-* `link_to`
-* `archive_text`
+**archive_link**
+**link_to**
+**archive_text**
 
 #### When no posts found ####
 
-* `nopost_text`
+**nopost_text**
 
 #### Styles ####
 
-* `margin_unit`
-* `intro_margin`
-* `title_margin`
-* `side_image_margin`
-* `bottom_image_margin`
-* `excerpt_margin`
-* `utility_margin`
-* `categories_margin`
-* `tags_margin`
-* `terms_margin`
-* `custom_field_margin`
-* `archive_margin`
-* `noposts_margin`
-* `custom_styles`
+**margin_unit**
+**intro_margin**
+**title_margin**
+**side_image_margin**
+**bottom_image_margin**
+**excerpt_margin**
+**utility_margin**
+**categories_margin**
+**tags_margin**
+**terms_margin**
+**custom_field_margin**
+**archive_margin**
+**noposts_margin**
+**custom_styles**
 
 #### Extras ####
 
-* `list_element`
-* `remove_bullets`
+**list_element**
+**remove_bullets**
 
 #### Debug ####
 
-* `debug_query`
-* `debug_params`
-* `debug_query_number`
+**debug_query**
+**debug_params**
+**debug_query_number**
