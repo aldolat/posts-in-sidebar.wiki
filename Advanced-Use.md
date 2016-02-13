@@ -347,37 +347,87 @@ You can use these options the customize the output of the shortcode.
 #### Posts retrieving ####
 
 **post_type**
- Specify the post type to retrieve. Options:
+ Specify the post type to retrieve. Accepted values:
 
 * `any` - Any type of post.
-* `post`
+* `post` - The default option, if none is specified.
 * `page`
 * `attachment`
 
 or any other custom post type.
 
+	[pissc post_type="page"]
+
 **posts_id**
 Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example:
 
-	posts_id=5,29,134
+	[pissc posts_id=5,29,134]
 
 **author**
+Specify the author nicename.
+
+	[pissc author="johndoe"]
 
 **author_in**
+Specify the author ID. This option supports multiple IDs comma separated, for example:
+
+	[pissc author_in=3,7,15]
 
 **cat**
+Specify the category slug. This option supports multiple slugs comma separated, for example:
+
+	[pissc cat="staff,news,our-works"]
+
+To display posts that have all of the categories, use `+` (a plus) between terms, for example:
+
+	[pissc cat="staff+news+our-works"]
 
 **tag**
+Specify the tag slug. This option supports multiple slugs comma separated, for example:
+
+	[pissc tag="staff,news,our-works"]
+
+To display posts that have all of the tags, use `+` (a plus) between terms, for example:
+
+	[pissc cat="staff+news+our-works"]
 
 **post_parent_in**
+Specify the ID of the post parent of other posts. This option supports multiple IDs comma separated, for example:
+
+	[pissc post_parent_in=3,7,15]
 
 **post_format**
+Specify the post format of the posts to retrieve.
+
+	[pissc post_format="image"]
 
 **number**
+Specify the number of posts to retrieve.
+
+	[pissc number=3]
 
 **orderby**
+Specify the order of the retrieved posts. Accepted values:
+
+* `id` - Order posts by IDs.
+* `author` - Order posts by author.
+* `title` - Order posts by title.
+* `name` - Order posts by name (post slug).
+* `date` - Order posts by date. The default option.
+* `modified` - Order by last modified date.
+* `parent` - Order by post/page parent ID.
+* `rand` - Random order.
+* `comment_count` - Order by number of comments.
+* `menu_order` - Order by Page Order.
+* `meta_value` - Order by meta value.
+* `meta_value_num` - Order by meta value if value is numeric.
+* `post__in` - Preserve post ID order given in the `posts_id` option.
 
 **order**
+Specify the ascending or descending order of the 'orderby' option. Accepted values:
+
+* `ASC` - Ascending order. The default option.
+* `DESC` - Descending order.
 
 **offset_number**
 
