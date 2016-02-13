@@ -421,8 +421,8 @@ Specify the order of the retrieved posts. Accepted values:
 * `rand` - Random order.
 * `comment_count` - Order by number of comments.
 * `menu_order` - Order by Page Order.
-* `meta_value` - Order by meta value.
-* `meta_value_num` - Order by meta value if value is numeric.
+* `meta_value` - Order by meta value. Note that `post_meta_key` option must be used (see below).
+* `meta_value_num` - Order by meta value if value is numeric. Note that `post_meta_key` option must be used (see below).
 * `post__in` - Preserve post ID order given in the `posts_id` option (see above).
 
 **order**  
@@ -451,14 +451,35 @@ Specify the post status of the posts to retrieve. Possible values:
 Plugins and themes can define other post statuses.
 
 **post_meta_key**  
+Specify the custom field key.
+
+For example, get posts with custom field `color` regardless of the custom field value:
+
+	[pissc post_meta_key="color"]
 
 **post_meta_val**  
+Specify the value of the custom field.
+
+For example, get posts with custom field value `green` regardless of the custom field key:
+
+	[pissc post_meta_val="green"]
+
+To get posts with custom field `color` and custom field value `green`:
+
+	[pissc post_meta_key="color" post_meta_val="green"]
 
 **search**  
+Specify the keyword search to get the posts.
+
+	[pissc search="words to search"]
 
 **ignore_sticky**  
+Specify if sticky posts will be managed as normal posts. Accepted values:
 
+* `true` - Ignore sticky post status.
+* `false` - Do not ignore sticky post status. The default option.
 
+	[pissc ignore_sticky=true]
 
 #### Taxonomies ####
 
