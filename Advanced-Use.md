@@ -42,7 +42,22 @@ As of version 1.21, these are the default options of the main function `pis_post
 		 * where we'll get posts from.
 		 */
 		'get_from_same_cat'   => false,
+		'number_same_cat'     => '',
 		'title_same_cat'      => '',
+		/* This is the author of the single post
+		 * where we'll get posts from.
+		 */
+		'get_from_same_author'=> false,
+		'number_same_author'  => '',
+		'title_same_author'   => '',
+		/* This is the custom field
+		 * to be used when on single post
+		 */
+		'get_from_custom_fld' => false,
+		's_custom_field_key'  => '',
+		's_custom_field_value'=> '',
+		'number_custom_field' => '',
+		'title_custom_field'  => '',
 
 		// Taxonomies
 		'relation'            => '',
