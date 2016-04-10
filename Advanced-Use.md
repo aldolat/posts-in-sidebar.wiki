@@ -3,6 +3,7 @@
 1. [The default options of the main function](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#the-default-options-of-the-main-function)
 1. [Filtering the output](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#filtering-the-output)
 1. [Using the shortcode](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#using-the-shortcode)
+1. [The "Get posts from taxonomy using custom field" option](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#the-get-posts-from-taxonomy-using-custom-field-option)
 
 ## The default options of the main function ##
 
