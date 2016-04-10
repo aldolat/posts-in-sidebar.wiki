@@ -753,3 +753,19 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 **debug_params**  
 
 **debug_query_number**  
+
+## The "Get posts from taxonomy using custom field" option
+
+As you know, the option "Get posts from current category" gets posts from the category of the main post, and works fine. If the single (main) post has more categories, the plugin can grab posts from only one category and it uses the category with key `0` in the array of categories.
+
+This option has been introduced in order to let the user choose the category (or tag) where the plugin will get posts from.
+
+To make this option in use, we'll use **Custom fields**. Wel'll create a custom field where the value is the name of the post's taxonomy we like. In this way, when the single post is displayed, the plugin will show the post from that taxonomy.
+
+These steps are necessary:
+
+* Create a new custom field with a unique name across all the posts or only across the posts you want. The uniqueness is due to the fact that this name will be used in the widget.
+* In every post of the site, that could have one or more categories, decide which category/tag of the post should be used to get posts from and write its slug in the Custom field value. Make sure that the post is under that category/tag. Before making these changes, the user must decide if he want to use categories or tags.
+* After having made this, create a widget of Posts in Sidebar activating the section "Get posts from taxonomy using custom field". Fill in the field for the custom field key and the type of taxonomy.
+* Save the widget and test the results.
+
