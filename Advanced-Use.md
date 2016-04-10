@@ -55,7 +55,7 @@ As of version 1.21, these are the default options of the main function `pis_post
 		 */
 		'get_from_custom_fld' => false,
 		's_custom_field_key'  => '',
-		's_custom_field_value'=> '',
+		's_custom_field_tax'  => '',
 		'number_custom_field' => '',
 		'title_custom_field'  => '',
 
