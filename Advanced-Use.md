@@ -761,7 +761,7 @@ As you know, the option "Get posts from current category" gets posts from the ca
 
 This option has been introduced in order to let the user choose the category (or tag) where the plugin will get posts from.
 
-To make this option in use, we'll use **Custom fields**. Wel'll create a custom field where the value is the name of the post's taxonomy we like. In this way, when the single post is displayed, the plugin will show the post from that taxonomy.
+To make this option in use, we'll use **Custom fields**. Wel'll create a custom field where the value is the slug of the post's taxonomy we like. In this way, when the single post is displayed, the plugin will show the post from that taxonomy.
 
 These steps are necessary:
 
