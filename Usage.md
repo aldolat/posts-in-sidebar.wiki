@@ -11,7 +11,7 @@ Like other WordPress plugins, Posts in Sidebar can be installed via the WordPres
 
 Once installed, the plugin will add a new widget in the administration panel for widgets, like this:
 
-[[/images/screenshot-1.png|alt=The widget panel|align=center|frame]]
+![The widget panel](/aldolat/posts-in-sidebar/wiki/images/screenshot-1.png)
 
 The widget is very full of options so to let you control almost every aspect of the output. For example, many users asked for help to reduce or simply change the space between every line of the output: while this could be accomplished via editing the CSS file of the theme, some users didn't know this and to avoid new requests of this type I added the options to control the space.
 
@@ -19,7 +19,7 @@ If you take a look at the options in the widget, it should be simple to understa
 
 ## Adding a custom image size ##
 
-[[/images/image_sizes.png|alt=The image sizes menu|align=center|frame]]
+![The image sizes menu](/aldolat/posts-in-sidebar/wiki/images/image_sizes.png)
 
 With _Posts in Sidebar_ you can choose which size of the featured image the plugin should show. If none of the standard image size doesn't fit your needs, you can add the size you like editing the `functions.php` file of your current theme.
 
@@ -47,7 +47,7 @@ Take note that all the images you already uploaded won't have the newly defined 
 
 ## Floating the featured image ##
 
-[[/images/floating.png|alt=The floating menu|align=center|frame]]
+![The floating menu](/aldolat/posts-in-sidebar/wiki/images/floating.png)
 
 The widget panel has a dropdown menu to make floating the image displayed:
 
