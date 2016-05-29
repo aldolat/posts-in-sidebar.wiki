@@ -72,7 +72,7 @@ Usually WordPress themes already have these classes; if not, add this code to yo
 		margin: 0 auto;
 	}
 
-Change the margin values according your needs.
+Change the margin values according to your needs.
 
 ## Types of text to display ##
 
