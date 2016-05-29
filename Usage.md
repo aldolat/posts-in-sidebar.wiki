@@ -76,7 +76,7 @@ Change the margin values according your needs.
 
 ## Types of text to display ##
 
-![The dropdown menu for types of text](/images/excerpts.png)
+![The dropdown menu for types of text](/aldolat/posts-in-sidebar/wiki/images/excerpts.png)
 
 In Posts in Sidebar these are the types of text that the plugin can display:
 
