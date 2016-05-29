@@ -1,3 +1,10 @@
+## Index ##
+
+1. [Installation](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#installation)
+1. [Adding a custom image size](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#adding-a-custom-image-size)
+1. [Floating the featured image](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#floating-the-featured-image)
+1. [Types of text to display](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#types-of-text-to-display)
+
 ## Installation ##
 
 Like other WordPress plugins, Posts in Sidebar can be installed via the WordPress dashboard. Look for _Posts in sidebar_, install it, and activate it.
@@ -69,7 +76,7 @@ Change the margin values according your needs.
 
 ## Types of text to display ##
 
-[[/images/excerpts.png|alt=Types of text|align=center|frame]]
+[[/images/excerpts.png|alt=The dropdown menu for types of text|align=center|frame]]
 
 In Posts in Sidebar these are the types of text that the plugin can display:
 
