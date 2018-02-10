@@ -52,11 +52,11 @@ You can use these options the customize the output of the shortcode.
 
 ### Posts retrieving
 
-**post_type**
- Specify the post type to retrieve. Accepted values:
+**post_type**  
+Specify the post type to retrieve. Accepted values:
 
 * `any` - Any type of post.
-* `post` - The default option, if none is specified.
+* `post` - *Default.* The default option, if none is specified.
 * `page`
 * `attachment`
 
@@ -66,68 +66,85 @@ or any other custom post type.
 [pissc post_type="page"]
 ```
 
-**posts_id**
+**post_type_multiple**  
+A list of post types, comma separated
+
+```
+[pissc post_type_multiple="post,page,book,recipe"]
+```
+
+**posts_id**  
 Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example:
 
 ```
 [pissc posts_id=5,29,134]
 ```
 
-**author**
+**author**  
 Specify the author nicename.
 
 ```
 [pissc author="johndoe"]
 ```
 
-**author_in**
+**author_in**  
 Specify the author ID. This option supports multiple IDs comma separated, for example:
 
 ```
 [pissc author_in=3,7,15]
 ```
 
-**cat**
+**posts_by_comments**  
+Get posts by recent comments. Only published posts, in descending order, will be retrieved.
+
+* `true` - Get posts by recent comments.
+* `false` - *Default.*
+
+```
+[pissc posts_by_comments=1]
+```
+
+**cat**  
 Specify the category slug. This option supports multiple slugs comma separated, for example:
 
 ```
 [pissc cat="staff,news,our-works"]
 ```
 
-To display posts that have all of the categories, use `+` (a plus) between terms, for example:
+To display posts that have all the categories, use `+` (a plus) between terms, for example:
 
 ```
 [pissc cat="staff+news+our-works"]
 ```
 
-**tag**
+**tag**  
 Specify the tag slug. This option supports multiple slugs comma separated, for example:
 
 ```
 [pissc tag="staff,news,our-works"]
 ```
 
-To display posts that have all of the tags, use `+` (a plus) between terms, for example:
+To display posts that have all the tags, use `+` (a plus) between terms, for example:
 
 ```
 [pissc cat="staff+news+our-works"]
 ```
 
-**post_parent_in**
+**post_parent_in**  
 Specify the ID of the post parent of other posts. This option supports multiple IDs comma separated, for example:
 
 ```
 [pissc post_parent_in=3,7,15]
 ```
 
-**post_format**
+**post_format**  
 Specify the post format of the posts to retrieve. The post formats list is defined by the theme in use.
 
 ```
 [pissc post_format="image"]
 ```
 
-**number**
+**number**  
 Specify the number of posts to retrieve.
 
 ```
@@ -136,14 +153,14 @@ Specify the number of posts to retrieve.
 
 A value of `-1` will show all the posts.
 
-**orderby**
+**orderby**  
 Specify the order of the retrieved posts. Accepted values:
 
 * `id` - Order posts by IDs.
 * `author` - Order posts by author.
 * `title` - Order posts by title.
 * `name` - Order posts by name (post slug).
-* `date` - Order posts by date. The default option.
+* `date` - *Default.* Order posts by date.
 * `modified` - Order by last modified date.
 * `parent` - Order by post/page parent ID.
 * `rand` - Random order.
@@ -153,23 +170,23 @@ Specify the order of the retrieved posts. Accepted values:
 * `meta_value_num` - Order by meta value if value is numeric. Note that `post_meta_key` option must be used (see below).
 * `post__in` - Preserve post ID order given in the `posts_id` option (see above).
 
-**order**
+**order**  
 Specify the ascending or descending order of the 'orderby' option. Accepted values:
 
-* `ASC` - Ascending order. The default option.
-* `DESC` - Descending order.
+* `ASC` - Ascending order.
+* `DESC` - *Default.* Descending order.
 
-**offset_number**
+**offset_number**  
 Specify the number of post to displace or pass over. The 'offset' parameter is ignored when `number=-1` (show all posts) is used.
 
 ```
 [pissc offset_number=5]
 ```
 
-**post_status**
+**post_status**  
 Specify the post status of the posts to retrieve. Possible values:
 
-* `publish` - Viewable by everyone. The default option.
+* `publish` - *Default.* Viewable by everyone.
 * `future` - Scheduled to be published in a future date.
 * `draft` - Incomplete post viewable by anyone with proper user level.
 * `pending` - Awaiting a user with the publish_posts capability (typically a user assigned the Editor role) to publish.
@@ -180,7 +197,7 @@ Specify the post status of the posts to retrieve. Possible values:
 
 Plugins and themes can define other post statuses.
 
-**post_meta_key**
+**post_meta_key**  
 Specify the custom field key.
 
 For example, get posts with custom field `color` regardless of the custom field value:
@@ -189,7 +206,7 @@ For example, get posts with custom field `color` regardless of the custom field 
 [pissc post_meta_key="color"]
 ```
 
-**post_meta_val**
+**post_meta_val**  
 Specify the value of the custom field.
 
 For example, get posts with custom field value `green` regardless of the custom field key:
@@ -204,14 +221,32 @@ To get posts with custom field `color` and custom field value `green`:
 [pissc post_meta_key="color" post_meta_val="green"]
 ```
 
-**search**
+**search**  
 Specify the keyword search to get the posts.
 
 ```
 [pissc search="words to search"]
 ```
 
-**ignore_sticky**
+**has_password**  
+Specify if the retrieved posts should have or not a password.
+
+* `"null"` - *Default.* String to be used as is, i.e. `"null"`. This means get posts with and without password.
+* `true` - String to be used as is, i.e. `"true"`. This means get posts with password.
+* `false` - String to be used as is, i.e. `"false"`. This means get posts without password.
+
+```
+[pissc has_password="null"]
+```
+
+**post_password**  
+Get posts with the specified password.
+
+```
+[pissc post_password="passwordforthepost"]
+```
+
+**ignore_sticky**  
 Specify if sticky posts will be managed as normal posts. Accepted values:
 
 * `true` - Ignore sticky post status.
@@ -223,257 +258,354 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 ### Taxonomies
 
-**relation**
+**relation**  
 
-**taxonomy_aa**
+**taxonomy_aa**  
 
-**field_aa**
+**field_aa**  
 
-**terms_aa**
+**terms_aa**  
 
-**operator_aa**
+**operator_aa**  
 
-**relation_a**
+**relation_a**  
 
-**taxonomy_ab**
+**taxonomy_ab**  
 
-**field_ab**
+**field_ab**  
 
-**terms_ab**
+**terms_ab**  
 
-**operator_ab**
+**operator_ab**  
 
-**taxonomy_ba**
+**taxonomy_ba**  
 
-**field_ba**
+**field_ba**  
 
-**terms_ba**
+**terms_ba**  
 
-**operator_ba**
+**operator_ba**  
 
-**relation_b**
+**relation_b**  
 
-**taxonomy_bb**
+**taxonomy_bb**  
 
-**field_bb**
+**field_bb**  
 
-**terms_bb**
+**terms_bb**  
 
-**operator_bb**
+**operator_bb**  
 
 ### Date query
 
-**date_year**
+**date_year**  
 
-**date_month**
+**date_month**  
 
-**date_week**
+**date_week**  
 
-**date_day**
+**date_day**  
 
-**date_hour**
+**date_hour**  
 
-**date_minute**
+**date_minute**  
 
-**date_second**
+**date_second**  
 
-**date_after_year**
+**date_after_year**  
 
-**date_after_month**
+**date_after_month**  
 
-**date_after_day**
+**date_after_day**  
 
-**date_before_year**
+**date_before_year**  
 
-**date_before_month**
+**date_before_month**  
 
-**date_before_day**
+**date_before_day**  
 
-**date_inclusive**
+**date_inclusive**  
 
-**date_column**
+**date_column**  
+
+**date_after_dyn_num**  
+
+**date_after_dyn_date**  
+
+**date_before_dyn_num**  
+
+**date_before_dyn_date**  
+
+**mq_relation**  
+
+**mq_key_aa**  
+
+**mq_value_aa**  
+
+**mq_compare_aa**  
+
+**mq_type_aa**  
+
+**mq_relation_a**  
+
+**mq_key_ab**  
+
+**mq_value_ab**  
+
+**mq_compare_ab**  
+
+**mq_type_ab**  
+
+**mq_key_ba**  
+
+**mq_value_ba**  
+
+**mq_compare_ba**  
+
+**mq_type_ba**  
+
+**mq_relation_b**  
+
+**mq_key_bb**  
+
+**mq_value_bb**  
+
+**mq_compare_bb**  
+
+**mq_type_bb**  
 
 
 ### Posts exclusion
 
-**author_not_in**
+**author_not_in**  
 
-**exclude_current_post**
+**exclude_current_post**  
 
-**post_not_in**
+**post_not_in**  
 
-**cat_not_in**
+**cat_not_in**  
 
-**tag_not_in**
+**tag_not_in**  
 
-**post_parent_not_in**
+**post_parent_not_in**  
 
 
 ### The title of the post
 
-**display_title**
-**link_on_title**
-**title_tooltip**
-**arrow**
+**display_title**  
+
+**link_on_title**  
+
+**arrow**  
+
+**title_length**  
+
+**title_length_unit**  
+
+**title_hellipsis**  
+
 
 ### The featured image of the post
 
-**display_image**
+**display_image**  
 
-**image_size**
+**image_size**  
 
-**image_align**
+**image_align**  
 
-**image_before_title**
+**image_before_title**  
 
-**image_link**
+**image_link**  
 
-**custom_image_url**
+**custom_image_url**  
 
-**custom_img_no_thumb**
+**custom_img_no_thumb**  
 
-**image_link_to_post**
+**image_link_to_post**  
 
 
 ### The text of the post
 
-**excerpt**
-**exc_length**
-**the_more**
-**exc_arrow**
+**excerpt**  
+
+**exc_length**  
+
+**exc_length_unit**  
+
+**the_more**  
+
+**exc_arrow**  
+
 
 ### Author, date and comments
 
-**display_author**
+**display_author**  
 
-**author_text**
+**author_text**  
 
-**linkify_author**
+**linkify_author**  
 
-**gravatar_display**
+**gravatar_display**  
 
-**gravatar_size**
+**gravatar_size**  
 
-**gravatar_default**
+**gravatar_default**  
 
-**gravatar_position**
+**gravatar_position**  
 
-**display_date**
+**display_date**  
 
-**date_text**
+**date_text**  
 
-**linkify_date**
+**linkify_date**  
 
-**display_mod_date**
+**display_time**  
 
-**mod_date_text**
+**display_mod_date**  
 
-**linkify_mod_date**
+**mod_date_text**  
 
-**comments**
+**linkify_mod_date**  
 
-**comments_text**
+**display_mod_time**  
 
-**linkify_comments**
+**comments**  
 
-**utility_sep**
+**comments_text**  
 
-**utility_after_title**
+**linkify_comments**  
+
+**utility_sep**  
+
+**utility_after_title**  
+
+**utility_before_title**  
 
 
 ### The categories of the post
 
-**categories**
-**categ_text**
-**categ_sep**
+**categories**  
+
+**categ_text**  
+
+**categ_sep**  
+
+**categ_before_title**  
+
+**categ_after_title**  
+
 
 ### The tags of the post
 
-**tags**
-**tags_text**
-**hashtag**
-**tag_sep**
+**tags**  
+
+**tags_text**  
+
+**hashtag**  
+
+**tag_sep**  
+
+**tags_before_title**  
+
+**tags_after_title**  
+
 
 ### The custom taxonomies of the post
 
-**display_custom_tax**
-**term_hashtag**
-**term_sep**
+**display_custom_tax**  
+
+**term_hashtag**  
+
+**term_sep**  
+
+**ctaxs_before_title**  
+
+**ctaxs_after_title**  
+
 
 ### The custom field
 
-**custom_field**
+**custom_field_all**  
 
-**custom_field_txt**
+**custom_field**  
 
-**meta**
+**custom_field_txt**  
 
-**custom_field_count**
+**meta**  
 
-**custom_field_hellip**
+**custom_field_count**  
 
-**custom_field_key**
+**custom_field_hellip**  
 
-**custom_field_sep**
+**custom_field_key**  
+
+**custom_field_sep**  
+
+**cf_before_title**  
+
+**cf_after_title**  
 
 
 ### The link to the archive
 
-**archive_link**
+**archive_link**  
 
-**link_to**
+**link_to**  
 
-**tax_name**
+**tax_name**  
 
-**tax_term_name**
+**tax_term_name**  
 
-**archive_text**
+**archive_text**  
 
 
 ### When no posts found
 
-**nopost_text**
+**nopost_text**  
+
 
 ### Styles
 
-**margin_unit**
+**margin_unit**  
 
-**intro_margin**
+**intro_margin**  
 
-**title_margin**
+**title_margin**  
 
-**side_image_margin**
+**side_image_margin**  
 
-**bottom_image_margin**
+**bottom_image_margin**  
 
-**excerpt_margin**
+**excerpt_margin**  
 
-**utility_margin**
+**utility_margin**  
 
-**categories_margin**
+**categories_margin**  
 
-**tags_margin**
+**tags_margin**  
 
-**terms_margin**
+**terms_margin**  
 
-**custom_field_margin**
+**custom_field_margin**  
 
-**archive_margin**
+**archive_margin**  
 
-**noposts_margin**
+**noposts_margin**  
 
 
 ### Extras
 
-**list_element**
+**list_element**  
 
-**remove_bullets**
+**remove_bullets**  
+
+**add_wp_post_classes**  
 
 
 ### Debug
 
-**debug_query**
+**admin_only**  
 
-**debug_params**
+**debug_query**  
 
-**debug_query_number**
+**debug_params**  
