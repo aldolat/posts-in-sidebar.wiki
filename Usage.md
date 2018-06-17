@@ -107,7 +107,7 @@ The result can be something like this:
 
 ### Getting posts from multiple post types
 
-If you want to get posts that have `exclude_from_search` set to `true`, define the various custom post types in “Multiple post types” field.
+If you want to get posts that have `exclude_from_search` set to `true` (for example, bbPress creates its own custom post types with this option activated), define the various custom post types in “Multiple post types” field.
 
 For example, you can get posts from regular posts, pages, "book" custom post type, and "topic" bbPress custom post type:
 
