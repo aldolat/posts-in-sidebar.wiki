@@ -115,4 +115,4 @@ For example, you can get posts from regular posts, pages, "book" custom post typ
 
 This is the result:
 
-![Mixed posts 2](/aldolat/posts-in-sidebar/wiki/images/multiple-post-types.png)
+![Mixed posts 2](/aldolat/posts-in-sidebar/wiki/images/mixed-posts-2.png)
