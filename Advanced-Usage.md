@@ -1,12 +1,12 @@
 ## Index ##
 
-1. [The default options of the main function](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#the-default-options-of-the-main-function)
-1. [Filtering the output](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#filtering-the-output)
-	1. [Adding a single class](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#adding-a-single-class)
-	1. [Adding multiple classes](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#adding-multiple-classes)
-	1. [Hook for all the classes](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#hook-for-all-the-classes)
-	1. [Hooks for categories and tags list](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#hooks-for-categories-and-tags)
-1. [The "Get posts from taxonomy using custom field" option](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Use#the-get-posts-from-taxonomy-using-custom-field-option)
+1. [The default options of the main function](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage#the-default-options-of-the-main-function)
+1. [Filtering the output](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage#filtering-the-output)
+	1. [Adding a single class](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage#adding-a-single-class)
+	1. [Adding multiple classes](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage#adding-multiple-classes)
+	1. [Hook for all the classes](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage#hook-for-all-the-classes)
+	1. [Hooks for categories and tags list](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage#hooks-for-categories-and-tags)
+1. [The "Get posts from taxonomy using custom field" option](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage#the-get-posts-from-taxonomy-using-custom-field-option)
 
 ## The default options of the main function ##
 
