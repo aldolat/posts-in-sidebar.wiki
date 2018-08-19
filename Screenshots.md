@@ -1,14 +1,14 @@
 Here are some screenshots of the widget.
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
-	- [The widget panel (all sections are closed).](#the-widget-panel-all-sections-are-closed)
-	- [The widget panel (all sections are open).](#the-widget-panel-all-sections-are-open)
-	- [A simple output of the widget: title, excerpt and link to the entire archive.](#a-simple-output-of-the-widget-title-excerpt-and-link-to-the-entire-archive)
-	- [Displaying the featured image, floating left.](#displaying-the-featured-image-floating-left)
-	- [The same image as before, but in larger size.](#the-same-image-as-before-but-in-larger-size)
-	- [The introductory text for the widget.](#the-introductory-text-for-the-widget)
-	- [Displaying the full set of items (categories, date, author, tags, and so on).](#displaying-the-full-set-of-items-categories-date-author-tags-and-so-on)
+1. [The widget panel (all sections are closed).](#the-widget-panel-all-sections-are-closed)
+2. [The widget panel (all sections are open).](#the-widget-panel-all-sections-are-open)
+3. [A simple output of the widget: title, excerpt and link to the entire archive.](#a-simple-output-of-the-widget-title-excerpt-and-link-to-the-entire-archive)
+4. [Displaying the featured image, floating left.](#displaying-the-featured-image-floating-left)
+5. [The same image as before, but in larger size.](#the-same-image-as-before-but-in-larger-size)
+6. [The introductory text for the widget.](#the-introductory-text-for-the-widget)
+7. [Displaying the full set of items (categories, date, author, tags, and so on).](#displaying-the-full-set-of-items-categories-date-author-tags-and-so-on)
 
 <!-- /TOC -->
 
