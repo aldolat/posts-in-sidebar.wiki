@@ -1,14 +1,16 @@
-## Index ##
+<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-1. [Installation](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#installation)
-1. [Adding a custom image size](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#adding-a-custom-image-size)
-1. [Floating the featured image](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#floating-the-featured-image)
-1. [Types of text to display](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#types-of-text-to-display)
-1. [Getting posts from multiple post types](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#getting-posts-from-multiple-post-types)
-	1. [Getting posts from any type of posts](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#getting-posts-from-any-type-of-posts)
-	1. [Getting posts from multiple post types](https://github.com/aldolat/posts-in-sidebar/wiki/Usage#getting-posts-from-multiple-post-types)
+- [Installation](#installation)
+- [Adding a custom image size](#adding-a-custom-image-size)
+- [Floating the featured image](#floating-the-featured-image)
+- [Types of text to display](#types-of-text-to-display)
+- [Getting posts from multiple post types](#getting-posts-from-multiple-post-types)
+	- [Getting posts from any type of posts](#getting-posts-from-any-type-of-posts)
+	- [Getting posts from multiple post types](#getting-posts-from-multiple-post-types)
 
-## Installation ##
+<!-- /TOC -->
+
+## Installation
 
 Like other WordPress plugins, Posts in Sidebar can be installed via the WordPress dashboard. Look for _Posts in sidebar_, install it, and activate it.
 
@@ -20,7 +22,7 @@ The widget is very full of options so to let you control almost every aspect of 
 
 If you take a look at the options in the widget, it should be simple to understand and very self explanatory. Play with this options until you are satisfied with the results!
 
-## Adding a custom image size ##
+## Adding a custom image size
 
 ![The image sizes menu](/aldolat/posts-in-sidebar/wiki/images/image_sizes.png)
 
@@ -48,7 +50,7 @@ Save the file. Now go to your widget panel and the new size should be there.
 
 Take note that all the images you already uploaded won't have the newly defined sizes: only the new images you'll upload from now will have. To regenerate all the sizes for all the images, you can use a plugin like [Simple Image Sizes](http://wordpress.org/plugins/simple-image-sizes/). This plugin will help you on regenerate all the images at once or, if you want, one by one.
 
-## Floating the featured image ##
+## Floating the featured image
 
 ![The floating menu](/aldolat/posts-in-sidebar/wiki/images/floating.png)
 
@@ -77,7 +79,7 @@ Usually WordPress themes already have these classes; if not, add this code to yo
 
 Change the margin values according to your needs.
 
-## Types of text to display ##
+## Types of text to display
 
 ![The dropdown menu for types of text](/aldolat/posts-in-sidebar/wiki/images/excerpts.png)
 

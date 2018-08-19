@@ -1,7 +1,34 @@
-## Index
+**Work in progress!!**
 
-1. [Examples](https://github.com/aldolat/posts-in-sidebar/wiki/The-Shortcode#examples)
-1. [Options of the shortcode](https://github.com/aldolat/posts-in-sidebar/wiki/The-Shortcode#options-of-the-shortcode)
+<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Examples](#examples)
+	- [Display a list of n recent posts](#display-a-list-of-n-recent-posts)
+	- [Display the three most recent posts](#display-the-three-most-recent-posts)
+	- [Display the three most recent posts while ignoring the sticky posts](#display-the-three-most-recent-posts-while-ignoring-the-sticky-posts)
+	- [Display the three most recent posts from the "markup" category and display categories and tags of the posts](#display-the-three-most-recent-posts-from-the-markup-category-and-display-categories-and-tags-of-the-posts)
+	- [Display the three most recent posts from the "markup" category and customize the "Read more" link text](#display-the-three-most-recent-posts-from-the-markup-category-and-customize-the-read-more-link-text)
+	- [Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard)](#display-the-two-most-recent-posts-with-books-post-type-and-display-all-the-taxonomies-custom-and-wordpress-standard)
+- [Options of the shortcode](#options-of-the-shortcode)
+	- [Posts retrieving](#posts-retrieving)
+	- [Taxonomies](#taxonomies)
+	- [Date query](#date-query)
+	- [Posts exclusion](#posts-exclusion)
+	- [The title of the post](#the-title-of-the-post)
+	- [The featured image of the post](#the-featured-image-of-the-post)
+	- [The text of the post](#the-text-of-the-post)
+	- [Author, date and comments](#author-date-and-comments)
+	- [The categories of the post](#the-categories-of-the-post)
+	- [The tags of the post](#the-tags-of-the-post)
+	- [The custom taxonomies of the post](#the-custom-taxonomies-of-the-post)
+	- [The custom field](#the-custom-field)
+	- [The link to the archive](#the-link-to-the-archive)
+	- [When no posts found](#when-no-posts-found)
+	- [Styles](#styles)
+	- [Extras](#extras)
+	- [Debug](#debug)
+
+<!-- /TOC -->
 
 As of version 3.0 the plugin sports a shortcode. The shortcode supports the full range of options as the widget.
 Here is a list of examples.
