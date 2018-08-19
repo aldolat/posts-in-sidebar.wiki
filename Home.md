@@ -5,11 +5,11 @@ Posts in Sidebar is a plugin for WordPress and, once activated, it adds a new wi
 ## Index of the wiki
 
 1. [Index of pages](https://github.com/aldolat/posts-in-sidebar/wiki/_pages)
+1. [Screenshots](https://github.com/aldolat/posts-in-sidebar/wiki/Screenshots)
 1. [Usage](https://github.com/aldolat/posts-in-sidebar/wiki/Usage)
 1. [Advanced usage](https://github.com/aldolat/posts-in-sidebar/wiki/Advanced-Usage)
 1. [The Shortcode](https://github.com/aldolat/posts-in-sidebar/wiki/The-Shortcode)
 1. [FAQ](https://github.com/aldolat/posts-in-sidebar/wiki/FAQ)
-1. [Screenshots](https://github.com/aldolat/posts-in-sidebar/wiki/Screenshots)
 
 ## Description
 
