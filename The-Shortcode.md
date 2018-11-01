@@ -502,6 +502,10 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **linkify_comments**  
 
+**display_comm_num_only**  
+
+**hide_zero_comments**  
+
 **utility_sep**  
 
 **utility_after_title**  
