@@ -7,6 +7,10 @@
 		- [Adding multiple classes](#adding-multiple-classes)
 	- [Hook for all the classes](#hook-for-all-the-classes)
 	- [Hooks for categories and tags list](#hooks-for-categories-and-tags-list)
+	- [Filtering the widget title](#filtering-the-widget-title)
+		- [Change the title of all the widgets of any plugin](#change-the-title-of-all-the-widgets-of-any-plugin)
+		- [Change the title of all the widgets of a specific plugin.](#change-the-title-of-all-the-widgets-of-a-specific-plugin)
+		- [Change the title of a specific instance of a plugin.](#change-the-title-of-a-specific-instance-of-a-plugin)
 - [The "Get posts from taxonomy using custom field" option](#the-get-posts-from-taxonomy-using-custom-field-option)
 
 <!-- /TOC -->
@@ -479,6 +483,76 @@ function add_class_to_the_term_list( $list ) {
 }
 add_filter( 'pis_categories_list', 'add_class_to_the_term_list' );
 add_filter( 'pis_tags_list', 'add_class_to_the_term_list' );
+```
+
+### Filtering the widget title
+
+Changing the title of the widgets can be done using a filter. You can change the
+title of all the widgets of any plugin, or you can change the title of all the
+widgets of a specific plugin, or even the title of a specific instance of a
+plugin. Here is the code of these three situations.
+
+#### Change the title of all the widgets of any plugin
+
+Add the string ` (all widgets)` to the end of the title:
+
+```
+/**
+ * Change the title of all the widgets of any plugin.
+ *
+ * @param string $title The string with the input title.
+ * @return string $title The filtered title.
+ */
+function change_all_widget_titles( $title ) {
+	$title .= ' (all widgets)';
+	return $title;
+}
+add_filter( 'widget_title', 'change_all_widget_titles', 10, 1 );
+```
+
+#### Change the title of all the widgets of a specific plugin.
+
+Add the string ` (all PiS widgets)` to the end of the title:
+
+```
+/**
+ * Change the title of all the widgets of a specific plugin.
+ *
+ * @param string $title    The string with the input title.
+ * @param array  $instance Array of settings for the current widget.
+ * @param string $id_base  The string with the id_base of the widget plugin.
+ *                         The param $id_base contains the base string,
+ *                         without the trailing number.
+ * @return string $title The filtered title.
+ */
+function change_title_specific_plugin( $title, $instance, $id_base ) {
+	if ( 'pis_posts_in_sidebar' === $id_base ) {
+		$title .= ' (all PiS widgets)';
+	}
+	return $title;
+}
+add_filter( 'widget_title', 'change_title_specific_plugin', 10, 3 );
+```
+
+#### Change the title of a specific instance of a plugin.
+
+Add the string ` (a specific PiS widget)` to the end of the title:
+
+```
+/**
+ * Change the title of a specific instance of a plugin.
+ *
+ * @param string $title    The string with the input title.
+ * @param array  $instance Array of settings for the current widget.
+ * @return string $title The filtered title.
+ */
+function change_title_specific_instance( $title, $instance ) {
+	if ( 'pis_posts_in_sidebar-18' === $instance['widget_id'] ) {
+		$title .= ' (a specific PiS widget)';
+	}
+	return $title;
+}
+add_filter( 'widget_title', 'change_title_specific_instance', 10, 2 );
 ```
 
 ## The "Get posts from taxonomy using custom field" option
