@@ -9,7 +9,7 @@
 	- [Hooks for categories and tags list](#hooks-for-categories-and-tags-list)
 	- [Filtering the widget title](#filtering-the-widget-title)
 		- [Change the title of all the widgets of any plugin](#change-the-title-of-all-the-widgets-of-any-plugin)
-		- [Change the title of all the widgets of a specific plugin.](#change-the-title-of-all-the-widgets-of-a-specific-plugin)
+		- [Change the title of all the widgets of a specific plugin](#change-the-title-of-all-the-widgets-of-a-specific-plugin)
 		- [Change the title of a specific instance of a plugin.](#change-the-title-of-a-specific-instance-of-a-plugin)
 - [The "Get posts from taxonomy using custom field" option](#the-get-posts-from-taxonomy-using-custom-field-option)
 
@@ -494,6 +494,8 @@ plugin. Here is the code of these three situations.
 
 #### Change the title of all the widgets of any plugin
 
+This code will change the title of all the widgets of any plugin.
+
 Add the string ` (all widgets)` to the end of the title:
 
 ```
@@ -510,7 +512,9 @@ function change_all_widget_titles( $title ) {
 add_filter( 'widget_title', 'change_all_widget_titles', 10, 1 );
 ```
 
-#### Change the title of all the widgets of a specific plugin.
+#### Change the title of all the widgets of a specific plugin
+
+This code will change the title of all the widgets of a single plugin.
 
 Add the string ` (all PiS widgets)` to the end of the title:
 
@@ -535,6 +539,8 @@ add_filter( 'widget_title', 'change_title_specific_plugin', 10, 3 );
 ```
 
 #### Change the title of a specific instance of a plugin.
+
+This code will change the title of a single widget of *Posts in Sidebar* plugin.
 
 Add the string ` (a specific PiS widget)` to the end of the title:
 
