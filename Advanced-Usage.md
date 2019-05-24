@@ -552,13 +552,17 @@ Add the string ` (a specific PiS widget)` to the end of the title:
  * @param array  $instance Array of settings for the current widget.
  * @return string $title The filtered title.
  */
-function change_title_specific_instance( $title, $instance ) {
-	if ( 'pis_posts_in_sidebar-18' === $instance['widget_id'] ) {
-		$title .= ' (a specific PiS widget)';
-	}
-	return $title;
-}
-add_filter( 'widget_title', 'change_title_specific_instance', 10, 2 );
+ function change_title_specific_instance( $title, $instance ) {
+ 	if ( ! isset( $instance['widget_id'] ) ) {
+ 		return;
+ 	}
+
+ 	if ( 'pis_posts_in_sidebar-18' === $instance['widget_id'] ) {
+ 		$title .= ' (a specific PiS widget)';
+ 	}
+ 	return $title;
+ }
+ add_filter( 'widget_title', 'change_title_specific_instance', 10, 2 );
 ```
 
 ## The "Get posts from taxonomy using custom field" option
