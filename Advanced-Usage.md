@@ -492,11 +492,15 @@ title of all the widgets of any plugin, or you can change the title of all the
 widgets of a specific plugin, or even the title of a specific instance of a
 plugin. Here is the code of these three situations.
 
+These functions can be added in the `functions.php` file of your current theme
+or, better, in a *functions plugin* (a plugin that collects the functions that
+you want to use even when changing your theme) you have created for yourself.
+
 #### Change the title of all the widgets of any plugin
 
 This code will change the title of all the widgets of any plugin.
 
-Add the string ` (all widgets)` to the end of the title:
+What this functions does: adds the string ` (all widgets)` to the end of the title:
 
 ```
 /**
@@ -516,7 +520,7 @@ add_filter( 'widget_title', 'change_all_widget_titles', 10, 1 );
 
 This code will change the title of all the widgets of a single plugin.
 
-Add the string ` (all PiS widgets)` to the end of the title:
+What this functions does: adds the string ` (all PiS widgets)` to the end of the title:
 
 ```
 /**
@@ -542,7 +546,7 @@ add_filter( 'widget_title', 'change_title_specific_plugin', 10, 3 );
 
 This code will change the title of a single widget of *Posts in Sidebar* plugin.
 
-Add the string ` (a specific PiS widget)` to the end of the title:
+What this functions does: adds the string ` (a specific PiS widget)` to the end of the title:
 
 ```
 /**
