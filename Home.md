@@ -1,3 +1,5 @@
+# Posts in Sidebar wiki
+
 Welcome to the Posts in Sidebar wiki!
 
 Posts in Sidebar is a plugin for WordPress and, once activated, it adds a new widget in your administration panel for widgets. Using this widget you'll be able to display a list of posts in your sidebar. The posts can be retrieved in various ways: using categories, tags, post formats, custom post types, and so on.
