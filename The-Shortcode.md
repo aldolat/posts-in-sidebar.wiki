@@ -282,6 +282,14 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 ### Taxonomies
 
 **relation**  
+The logical relationship between each inner taxonomy array when there is more than one. Do not use with a single inner taxonomy array.
+
+* `AND` - Get posts that have both the two taxonomies.
+* `OR` - Get posts that have one of the two taxonomies at least.
+
+```text
+[pissc post_type="any" relation="AND" taxonomy_aa="category" field_aa="slug" terms_aa="aciform" operator_aa="IN" taxonomy_ba="post_tag" field_ba="term_id" terms_ba="116,121" operator_ba="IN" debug_query=true]
+```
 
 **taxonomy_aa**  
 
