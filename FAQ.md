@@ -1,6 +1,3 @@
-## Index of FAQs
-
-- [Index of FAQs](#index-of-faqs)
 - [May I retrieve posts using category and tag](#may-i-retrieve-posts-using-category-and-tag)
 - [How can I float my images](#how-can-i-float-my-images)
 - [How can I add new size for my images](#how-can-i-add-new-size-for-my-images)
