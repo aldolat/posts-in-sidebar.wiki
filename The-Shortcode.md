@@ -1,34 +1,30 @@
 **Work in progress!!**
 
-<!-- TOC depthFrom:2 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
-
-- [Examples](#examples)
-	- [Display a list of n recent posts](#display-a-list-of-n-recent-posts)
-	- [Display the three most recent posts](#display-the-three-most-recent-posts)
-	- [Display the three most recent posts while ignoring the sticky posts](#display-the-three-most-recent-posts-while-ignoring-the-sticky-posts)
-	- [Display the three most recent posts from the "markup" category and display categories and tags of the posts](#display-the-three-most-recent-posts-from-the-markup-category-and-display-categories-and-tags-of-the-posts)
-	- [Display the three most recent posts from the "markup" category and customize the "Read more" link text](#display-the-three-most-recent-posts-from-the-markup-category-and-customize-the-read-more-link-text)
-	- [Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard)](#display-the-two-most-recent-posts-with-books-post-type-and-display-all-the-taxonomies-custom-and-wordpress-standard)
-- [Options of the shortcode](#options-of-the-shortcode)
-	- [Posts retrieving](#posts-retrieving)
-	- [Taxonomies](#taxonomies)
-	- [Date query](#date-query)
-	- [Posts exclusion](#posts-exclusion)
-	- [The title of the post](#the-title-of-the-post)
-	- [The featured image of the post](#the-featured-image-of-the-post)
-	- [The text of the post](#the-text-of-the-post)
-	- [Author, date and comments](#author-date-and-comments)
-	- [The categories of the post](#the-categories-of-the-post)
-	- [The tags of the post](#the-tags-of-the-post)
-	- [The custom taxonomies of the post](#the-custom-taxonomies-of-the-post)
-	- [The custom field](#the-custom-field)
-	- [The link to the archive](#the-link-to-the-archive)
-	- [When no posts found](#when-no-posts-found)
-	- [Styles](#styles)
-	- [Extras](#extras)
-	- [Debug](#debug)
-
-<!-- /TOC -->
+* [Examples](#examples)
+	* [Display a list of n recent posts](#display-a-list-of-n-recent-posts)
+	* [Display the three most recent posts](#display-the-three-most-recent-posts)
+	* [Display the three most recent posts while ignoring the sticky posts](#display-the-three-most-recent-posts-while-ignoring-the-sticky-posts)
+	* [Display the three most recent posts from the "markup" category and display categories and tags of the posts](#display-the-three-most-recent-posts-from-the-markup-category-and-display-categories-and-tags-of-the-posts)
+	* [Display the three most recent posts from the "markup" category and customize the "Read more" link text](#display-the-three-most-recent-posts-from-the-markup-category-and-customize-the-read-more-link-text)
+	* [Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard)](#display-the-two-most-recent-posts-with-books-post-type-and-display-all-the-taxonomies-custom-and-wordpress-standard)
+* [Options of the shortcode](#options-of-the-shortcode)
+	* [Posts retrieving](#posts-retrieving)
+	* [Taxonomies](#taxonomies)
+	* [Date query](#date-query)
+	* [Posts exclusion](#posts-exclusion)
+	* [The title of the post](#the-title-of-the-post)
+	* [The featured image of the post](#the-featured-image-of-the-post)
+	* [The text of the post](#the-text-of-the-post)
+	* [Author, date and comments](#author-date-and-comments)
+	* [The categories of the post](#the-categories-of-the-post)
+	* [The tags of the post](#the-tags-of-the-post)
+	* [The custom taxonomies of the post](#the-custom-taxonomies-of-the-post)
+	* [The custom field](#the-custom-field)
+	* [The link to the archive](#the-link-to-the-archive)
+	* [When no posts found](#when-no-posts-found)
+	* [Styles](#styles)
+	* [Extras](#extras)
+	* [Debug](#debug)
 
 As of version 3.0 the plugin sports a shortcode. The shortcode supports the full range of options as the widget.
 Here is a list of examples.
@@ -416,7 +412,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **post_parent_not_in**  
 
-
 ### The title of the post
 
 **display_title**  
@@ -430,7 +425,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 **title_length_unit**  
 
 **title_hellipsis**  
-
 
 ### The featured image of the post
 
@@ -450,7 +444,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **image_link_to_post**  
 
-
 ### The text of the post
 
 **excerpt**  
@@ -462,7 +455,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 **the_more**  
 
 **exc_arrow**  
-
 
 ### Author, date and comments
 
@@ -512,7 +504,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **utility_before_title**  
 
-
 ### The categories of the post
 
 **categories**  
@@ -524,7 +515,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 **categ_before_title**  
 
 **categ_after_title**  
-
 
 ### The tags of the post
 
@@ -540,7 +530,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **tags_after_title**  
 
-
 ### The custom taxonomies of the post
 
 **display_custom_tax**  
@@ -552,7 +541,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 **ctaxs_before_title**  
 
 **ctaxs_after_title**  
-
 
 ### The custom field
 
@@ -576,7 +564,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **cf_after_title**  
 
-
 ### The link to the archive
 
 **archive_link**  
@@ -589,11 +576,9 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **archive_text**  
 
-
 ### When no posts found
 
 **nopost_text**  
-
 
 ### Styles
 
@@ -623,7 +608,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 
 **noposts_margin**  
 
-
 ### Extras
 
 **list_element**  
@@ -631,7 +615,6 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 **remove_bullets**  
 
 **add_wp_post_classes**  
-
 
 ### Debug
 
