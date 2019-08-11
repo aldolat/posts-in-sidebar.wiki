@@ -418,48 +418,180 @@ CUstom field type. Accepts: `NUMERIC`, `BINARY`, `CHAR`, `DATE`, `DATETIME`, `DE
 ### Posts exclusion
 
 **author_not_in**  
+Specify the IDs of the authors whose posts must be excluded. Accepts IDs, comma separated.
+
+```text
+[pissc author_not_in="3,15,18"]
+```
 
 **exclude_current_post**  
+Automatically exclude the current post in single post or the current page in single page.
+
+```text
+[pissc exclude_current_post=true]
+```
 
 **post_not_in**  
+Exclude posts that have the specifid IDs. Accepts IDs, comma separated.
+
+```text
+[pissc post_not_in="547,15,92"]
+```
 
 **cat_not_in**  
+Exclude posts that have the specified IDs of categories. Accepts IDs, comma separated.
+
+```text
+[pissc cat_not_in="547,15,92"]
+```
 
 **tag_not_in**  
+Exclude posts that have the specified IDs of tags. Accepts IDs, comma separated.
+
+```text
+[pissc tag_not_in="547,15,92"]
+```
 
 **post_parent_not_in**  
+Exclude posts whose parent is in the specified IDs. Accepts IDs, comma separated.
+
+```text
+[pissc post_parent_not_in="547,15,92"]
+```
 
 ### The title of the post
 
 **display_title**  
+Whether the title of the post should be displayed.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_title=false]
+```
 
 **link_on_title**  
+Wheter the title of the post should be linked to the post itself.
+
+* `true` - *Default.*
+* `false`
+
+```text
+[pissc link_on_title=false]
+```
 
 **arrow**  
+Wheter an HTML arrow should be displayed after the title.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc link_on_title=false]
+```
 
 **title_length**  
+The maximum length of the title.
+
+```text
+[pissc title_length=30]
+```
 
 **title_length_unit**  
+The measuring unit to be used for the title length.
+
+* `words` - *Default.* Use words for count.
+* `chars` - Use characters for count.
+
+```text
+[pissc title_length=30 title_length_unit=chars]
+```
 
 **title_hellipsis**  
+Wheter the shortened title should be followed by an hellipsis (`...`).
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc title_length=30 title_length_unit=chars title_hellipsis=true]
+```
 
 ### The featured image of the post
 
 **display_image**  
+Whether the featured image of the post should be displayed.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_image=true]
+```
 
 **image_size**  
+Specify the size of the featured image. The sizes are created by the current theme or by other plugins.
+
+```text
+[pissc display_image=true image_size="post-thumbnail"]
+```
 
 **image_align**  
+Specify the alignment of the featured image.
+
+* `nochange` - *Default.*
+* `left`
+* `right`
+* `center`
+
+```text
+[pissc display_image=true image_size="post-thumbnail" image_align="center"]
+```
 
 **image_before_title**  
+Wheter the featured image should be displayed before the title.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_image=true image_size="post-thumbnail" image_align="center" image_before_title=true]
+```
 
 **image_link**  
+Specify the custom URL where the featured image should be linked to.
+
+```text
+[pissc display_image=true image_size="post-thumbnail" image_link="https://www.example.com"]
+```
 
 **custom_image_url**  
+Specify the URI of an image to be used instead of the standard featured image.
+
+```text
+[pissc display_image=true image_size="post-thumbnail" custom_image_url="https://www.example.com/images/image.jpg"]
+```
 
 **custom_img_no_thumb**  
+Whether the `custom_image_url` should be used only if the post doesn't have a featured image.
+
+* `true` - *Default.*
+* `false`
+
+```text
+[pissc display_image=true image_size="post-thumbnail" custom_image_url="https://www.example.com/images/image.jpg" custom_img_no_thumb=true]
+```
 
 **image_link_to_post**  
+Whether the featured image should be linked to the post.
+
+* `true` - *Default.*
+* `false`
+
+```text
+[pissc display_image=true image_link_to_post=false]
+```
 
 ### The text of the post
 
