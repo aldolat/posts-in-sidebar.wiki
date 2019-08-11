@@ -1,30 +1,31 @@
 **Work in progress!!**
 
 * [Examples](#examples)
-	* [Display a list of n recent posts](#display-a-list-of-n-recent-posts)
-	* [Display the three most recent posts](#display-the-three-most-recent-posts)
-	* [Display the three most recent posts while ignoring the sticky posts](#display-the-three-most-recent-posts-while-ignoring-the-sticky-posts)
-	* [Display the three most recent posts from the "markup" category and display categories and tags of the posts](#display-the-three-most-recent-posts-from-the-markup-category-and-display-categories-and-tags-of-the-posts)
-	* [Display the three most recent posts from the "markup" category and customize the "Read more" link text](#display-the-three-most-recent-posts-from-the-markup-category-and-customize-the-read-more-link-text)
-	* [Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard)](#display-the-two-most-recent-posts-with-books-post-type-and-display-all-the-taxonomies-custom-and-wordpress-standard)
+  * [Display a list of n recent posts](#display-a-list-of-n-recent-posts)
+  * [Display the three most recent posts](#display-the-three-most-recent-posts)
+  * [Display the three most recent posts while ignoring the sticky posts](#display-the-three-most-recent-posts-while-ignoring-the-sticky-posts)
+  * [Display the three most recent posts from the "markup" category and display categories and tags of the posts](#display-the-three-most-recent-posts-from-the-markup-category-and-display-categories-and-tags-of-the-posts)
+  * [Display the three most recent posts from the "markup" category and customize the "Read more" link text](#display-the-three-most-recent-posts-from-the-markup-category-and-customize-the-read-more-link-text)
+  * [Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard)](#display-the-two-most-recent-posts-with-books-post-type-and-display-all-the-taxonomies-custom-and-wordpress-standard)
 * [Options of the shortcode](#options-of-the-shortcode)
-	* [Posts retrieving](#posts-retrieving)
-	* [Taxonomies](#taxonomies)
-	* [Date query](#date-query)
-	* [Posts exclusion](#posts-exclusion)
-	* [The title of the post](#the-title-of-the-post)
-	* [The featured image of the post](#the-featured-image-of-the-post)
-	* [The text of the post](#the-text-of-the-post)
-	* [Author, date and comments](#author-date-and-comments)
-	* [The categories of the post](#the-categories-of-the-post)
-	* [The tags of the post](#the-tags-of-the-post)
-	* [The custom taxonomies of the post](#the-custom-taxonomies-of-the-post)
-	* [The custom field](#the-custom-field)
-	* [The link to the archive](#the-link-to-the-archive)
-	* [When no posts found](#when-no-posts-found)
-	* [Styles](#styles)
-	* [Extras](#extras)
-	* [Debug](#debug)
+  * [Posts retrieving](#posts-retrieving)
+  * [Custom taxonomy query](#custom-taxonomy-query)
+  * [Date query](#date-query)
+  * [Custom fields query](#custom-fields-query)
+  * [Posts exclusion](#posts-exclusion)
+  * [The title of the post](#the-title-of-the-post)
+  * [The featured image of the post](#the-featured-image-of-the-post)
+  * [The text of the post](#the-text-of-the-post)
+  * [Author, date and comments](#author-date-and-comments)
+  * [The categories of the post](#the-categories-of-the-post)
+  * [The tags of the post](#the-tags-of-the-post)
+  * [The custom taxonomies of the post](#the-custom-taxonomies-of-the-post)
+  * [The custom field](#the-custom-field)
+  * [The link to the archive](#the-link-to-the-archive)
+  * [When no posts found](#when-no-posts-found)
+  * [Styles](#styles)
+  * [Extras](#extras)
+  * [Debug](#debug)
 
 As of version 3.0 the plugin sports a shortcode. The shortcode supports the full range of options as the widget.
 Here is a list of examples.
@@ -33,7 +34,7 @@ Here is a list of examples.
 
 ### Display a list of n recent posts
 
-```
+```text
 [pissc]
 ```
 
@@ -41,31 +42,31 @@ where `n` is the number of posts inserted in "Blog pages show at most" located i
 
 ### Display the three most recent posts
 
-```
+```text
 [pissc number=3]
 ```
 
 ### Display the three most recent posts while ignoring the sticky posts
 
-```
+```text
 [pissc number=3 ignore_sticky=1]
 ```
 
 ### Display the three most recent posts from the "markup" category and display categories and tags of the posts
 
-```
+```text
 [pissc number=3 cat="markup" categories=1 tags=1]
 ```
 
 ### Display the three most recent posts from the "markup" category and customize the "Read more" link text
 
-```
+```text
 [pissc number=3 cat="markup" the_more="Read the full post &rarr;"]
 ```
 
 ### Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard)
 
-```
+```text
 [pissc post_type=books number=2 display_custom_tax=1 categories=1 tags=1]
 ```
 
@@ -85,35 +86,35 @@ Specify the post type to retrieve. Accepted values:
 
 or any other custom post type.
 
-```
+```text
 [pissc post_type="page"]
 ```
 
 **post_type_multiple**  
 A list of post types, comma separated
 
-```
+```text
 [pissc post_type_multiple="post,page,book,recipe"]
 ```
 
 **posts_id**  
 Specify the ID of the post to retrieve. This option supports multiple IDs comma separated, for example:
 
-```
+```text
 [pissc posts_id=5,29,134]
 ```
 
 **author**  
 Specify the author nicename.
 
-```
+```text
 [pissc author="johndoe"]
 ```
 
 **author_in**  
 Specify the author ID. This option supports multiple IDs comma separated, for example:
 
-```
+```text
 [pissc author_in=3,7,15]
 ```
 
@@ -123,54 +124,54 @@ Get posts by recent comments. Only published posts, in descending order, will be
 * `true` - Get posts by recent comments.
 * `false` - *Default.*
 
-```
+```text
 [pissc posts_by_comments=1]
 ```
 
 **cat**  
 Specify the category slug. This option supports multiple slugs comma separated, for example:
 
-```
+```text
 [pissc cat="staff,news,our-works"]
 ```
 
 To display posts that have all the categories, use `+` (a plus) between terms, for example:
 
-```
+```text
 [pissc cat="staff+news+our-works"]
 ```
 
 **tag**  
 Specify the tag slug. This option supports multiple slugs comma separated, for example:
 
-```
+```text
 [pissc tag="staff,news,our-works"]
 ```
 
 To display posts that have all the tags, use `+` (a plus) between terms, for example:
 
-```
+```text
 [pissc cat="staff+news+our-works"]
 ```
 
 **post_parent_in**  
 Specify the ID of the post parent of other posts. This option supports multiple IDs comma separated, for example:
 
-```
+```text
 [pissc post_parent_in=3,7,15]
 ```
 
 **post_format**  
 Specify the post format of the posts to retrieve. The post formats list is defined by the theme in use.
 
-```
+```text
 [pissc post_format="image"]
 ```
 
 **number**  
 Specify the number of posts to retrieve.
 
-```
+```text
 [pissc number=3]
 ```
 
@@ -202,7 +203,7 @@ Specify the ascending or descending order of the 'orderby' option. Accepted valu
 **offset_number**  
 Specify the number of post to displace or pass over. The 'offset' parameter is ignored when `number=-1` (show all posts) is used.
 
-```
+```text
 [pissc offset_number=5]
 ```
 
@@ -225,7 +226,7 @@ Specify the custom field key.
 
 For example, get posts with custom field `color` regardless of the custom field value:
 
-```
+```text
 [pissc post_meta_key="color"]
 ```
 
@@ -234,20 +235,20 @@ Specify the value of the custom field.
 
 For example, get posts with custom field value `green` regardless of the custom field key:
 
-```
+```text
 [pissc post_meta_val="green"]
 ```
 
 To get posts with custom field `color` and custom field value `green`:
 
-```
+```text
 [pissc post_meta_key="color" post_meta_val="green"]
 ```
 
 **search**  
 Specify the keyword search to get the posts.
 
-```
+```text
 [pissc search="words to search"]
 ```
 
@@ -258,14 +259,14 @@ Specify if the retrieved posts should have or not a password.
 * `true` - String to be used as is, i.e. `"true"`. This means get posts with password.
 * `false` - String to be used as is, i.e. `"false"`. This means get posts without password.
 
-```
+```text
 [pissc has_password="null"]
 ```
 
 **post_password**  
 Get posts with the specified password.
 
-```
+```text
 [pissc post_password="passwordforthepost"]
 ```
 
@@ -275,97 +276,111 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 * `true` - Ignore sticky post status.
 * `false` - Do not ignore sticky post status. The default option.
 
-```
+```text
 [pissc ignore_sticky=true]
 ```
 
-### Taxonomies
-
-**relation**  
-The logical relationship between each inner taxonomy array when there is more than one. Do not use with a single inner taxonomy array.
-
-* `AND` - Get posts that have both the two taxonomies.
-* `OR` - Get posts that have one of the two taxonomies at least.
+### Custom taxonomy query
 
 ```text
 [pissc post_type="any" relation="AND" taxonomy_aa="category" field_aa="slug" terms_aa="aciform" operator_aa="IN" taxonomy_ba="post_tag" field_ba="term_id" terms_ba="116,121" operator_ba="IN"]
 ```
 
+**relation**  
+**relation_a**  
+**relation_b**  
+The logical relationship between each inner taxonomy array when there is more than one. Do not use with a single inner taxonomy array.
+
+* `AND` - Get posts that have both the two taxonomies.
+* `OR` - Get posts that have one of the two taxonomies at least.
+
 **taxonomy_aa**  
+**taxonomy_ab**  
+**taxonomy_ba**  
+**taxonomy_bb**  
+The slug of the first taxonomy. `taxonomy_aa` corresponds to **Taxonomy A1** in the widget.
 
 **field_aa**  
+**field_ab**  
+**field_ba**  
+**field_bb**  
+Select taxonomy term by this field.
+
+* `term_id` - *Default.* The ID of the term.
+* `slug` - The slug of the term.
+* `name` - The name of the slug.
 
 **terms_aa**  
+**terms_ab**  
+**terms_ba**  
+**terms_bb**  
+The name (or ID or slug) of the single or multiple taxonomy, comma separated.
 
 **operator_aa**  
-
-**relation_a**  
-
-**taxonomy_ab**  
-
-**field_ab**  
-
-**terms_ab**  
-
 **operator_ab**  
-
-**taxonomy_ba**  
-
-**field_ba**  
-
-**terms_ba**  
-
 **operator_ba**  
-
-**relation_b**  
-
-**taxonomy_bb**  
-
-**field_bb**  
-
-**terms_bb**  
-
 **operator_bb**  
+Operator to test.
+
+* `IN` - Get posts that have one of the taxonomies, at least.
+* `NOT IN` - Get that do not have the taxonomies.
+* `AND` - Get posts that have all the taxonomies.
 
 ### Date query
 
+```text
+[pissc post_type="post" ignore_sticky=true date_after_year="2017" date_before_year="2018" date_before_month="03" date_before_day="01" date_inclusive=true date_column="post_date" display_date=true debug_query=true]
+```
+
 **date_year**  
-
 **date_month**  
-
 **date_week**  
-
 **date_day**  
-
 **date_hour**  
-
 **date_minute**  
-
 **date_second**  
+The date and time the post has been published.
 
 **date_after_year**  
-
 **date_after_month**  
-
 **date_after_day**  
-
 **date_before_year**  
-
 **date_before_month**  
-
 **date_before_day**  
+Get posts published after a certain date.
 
 **date_inclusive**  
+For after/before, whether exact value should be matched or not.
+
+* `true/false` (bool).
 
 **date_column**  
+Column to query against.
+
+* `post_date` - *Default.* The date of the post.
+* `post_date_gmt` - The date of the post in GMT format.
+* `post_modified` - The date of the last post modification.
+* `post_modified_gmt` - The date of the last post modification in GMT format.
 
 **date_after_dyn_num**  
+**date_before_dyn_num**  
+The amount of time from now within the posts have been published.
+
+* integer - Accepts only integer positive numbers.
 
 **date_after_dyn_date**  
-
-**date_before_dyn_num**  
-
 **date_before_dyn_date**  
+The type of time to be used.
+
+* `year`
+* `month`
+* `week`
+* `day`
+* `hour`
+* `minute`
+* `second`
+
+### Custom fields query
 
 **mq_relation**  
 
