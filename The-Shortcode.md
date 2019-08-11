@@ -382,44 +382,38 @@ The type of time to be used.
 
 ### Custom fields query
 
+```text
+[pissc post_type="post" mq_relation="OR" mq_key_aa="price" mq_value_aa="150" mq_compare_aa="=" mq_type_aa="NUMERIC" mq_key_ba="color" mq_value_ba="green" mq_compare_ba="LIKE" mq_type_ba="CHAR" mq_relation_a="AND" mq_key_ab="size" mq_value_ab="large" mq_compare_ab="LIKE" ignore_sticky=true debug_query=true]
+```
+
 **mq_relation**  
+**mq_relation_a**  
+**mq_relation_b**  
+The logical relationship between each inner meta_query array when there is more than one.
 
 **mq_key_aa**  
+**mq_key_ab**  
+**mq_key_ba**  
+**mq_key_bb**  
+The custom field key.
 
 **mq_value_aa**  
+**mq_value_ab**  
+**mq_value_ba**  
+**mq_value_bb**  
+The custom field value. Accepts one or more values of the custom field, comma separated.
 
 **mq_compare_aa**  
+**mq_compare_ab**  
+**mq_compare_ba**  
+**mq_compare_bb**  
+Operator to test for values. Accepts: `=`, `!=`, `>`, `>=`, `<`, `<=`, `LIKE`, `NOT LIKE`, `IN`, `NOT IN`, `BETWEEN`, `NOT BETWEEN`, `EXISTS`, `NOT EXISTS`.
 
 **mq_type_aa**  
-
-**mq_relation_a**  
-
-**mq_key_ab**  
-
-**mq_value_ab**  
-
-**mq_compare_ab**  
-
 **mq_type_ab**  
-
-**mq_key_ba**  
-
-**mq_value_ba**  
-
-**mq_compare_ba**  
-
 **mq_type_ba**  
-
-**mq_relation_b**  
-
-**mq_key_bb**  
-
-**mq_value_bb**  
-
-**mq_compare_bb**  
-
 **mq_type_bb**  
-
+CUstom field type. Accepts: `NUMERIC`, `BINARY`, `CHAR`, `DATE`, `DATETIME`, `DECIMAL`, `SIGNED`, `TIME`, `UNSIGNED`.
 
 ### Posts exclusion
 
