@@ -1,5 +1,3 @@
-**Work in progress!!**
-
 * [Examples](#examples)
   * [Display a list of n recent posts](#display-a-list-of-n-recent-posts)
   * [Display the three most recent posts](#display-the-three-most-recent-posts)
