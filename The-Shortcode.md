@@ -32,6 +32,8 @@ Here is a list of examples.
 
 ## Examples
 
+Note. Some options require a boolean value (true or false). In this case, you can use `true`/`false` or even `1`/`0`.
+
 ### Display a list of n recent posts
 
 ```text
@@ -647,50 +649,214 @@ Wheter the featured image should be displayed before the title.
 ### Author, date and comments
 
 **display_author**  
+Whether to display the author of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_author=true]
+```
 
 **author_text**  
+Specify the text to be used before the author name. Defaults to: "By".
+
+```text
+[pissc display_author=true author_text="Written by"]
+```
 
 **linkify_author**  
+Whether the author's name should be linked to his archive.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_author=true author_text="Written by" linkify_author=true]
+```
 
 **gravatar_display**  
+Whether to display the author's Gravatar.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_author=true author_text="Written by" linkify_author=true gravatar_display=true]
+```
 
 **gravatar_size**  
+Specify the size in pixels of the Gravatar image. Default size is 32 pixels.
+
+```text
+[pissc display_author=true author_text="Written by" linkify_author=true gravatar_display=true gravatar_size=32]
+```
 
 **gravatar_default**  
+Specify the URI of the Gravatar image, if the standard should not be used.
+
+```text
+[pissc display_author=true author_text="Written by" linkify_author=true gravatar_display=true gravatar_default="http://example.com/image.jpg"]
+```
 
 **gravatar_position**  
+Specify the position of the Gravatar.
+
+* `next_title` - Next to the post title.
+* `next_post` - Next to the post content.
+* `next_author` - *Default.* Next to the author name.
+
+```text
+[pissc display_author=true gravatar_display=true gravatar_position="next_title"]
+```
 
 **display_date**  
+Whether to display the date of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_date=true]
+```
 
 **date_text**  
+Specify the text to be used before the date. Defaults to: "Published on".
+
+```text
+[pissc display_date=true date_text="Published:"]
+```
 
 **linkify_date**  
+Whether the date should be linked to the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_date=true linkify_date=true]
+```
 
 **display_time**  
+Whether to display the time of the post. Note that `display_date` must be active for this option to work.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_date=true display_time=true]
+```
 
 **display_mod_date**  
+Whether to display the modification date of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_mod_date=true]
+```
 
 **mod_date_text**  
+Specify the text to be used before the modification date. Defaults to: "Modified on".
+
+```text
+[pissc display_mod_date=true mod_date_text="Last edit on"]
+```
 
 **linkify_mod_date**  
+Whether the modification should be linked to the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_mod_date=true linkify_mod_date=true]
+```
 
 **display_mod_time**  
+Whether to display the time of the post modification. Note that `display_mod_date` must be active for this option to work.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_mod_date=true display_mod_time=true]
+```
 
 **comments**  
+Wheter to display the post comments number.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc comments=true]
+```
 
 **comments_text**  
+Specify the text to be used before the post comments number. Defaults to: "Comments:".
+
+```text
+[pissc comments=true comments_text="Comments number:"]
+```
 
 **linkify_comments**  
+Whether the post comments number should be linked to the post comments.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc comments=true linkify_comments=true]
+```
 
 **display_comm_num_only**  
+Whether to display the comments number only.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc comments=true display_comm_num_only=true]
+```
 
 **hide_zero_comments**  
+Whether to hide the comments section if there is no comment.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc comments=true hide_zero_comments=true]
+```
 
 **utility_sep**  
+Specify the separator among the post metadata. These are: author, date/time and comments. Defaults to: `|`.
 
-**utility_after_title**  
+```text
+[pissc display_author=true display_date=true comments=true utility_sep="/"]
+```
 
 **utility_before_title**  
+Whether to display the metadata section before the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_author=true display_date=true comments=true utility_before_title=true]
+```
+
+**utility_after_title**  
+Whether to display the metadata section after the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_author=true display_date=true comments=true utility_after_title=true]
+```
 
 ### The categories of the post
 
