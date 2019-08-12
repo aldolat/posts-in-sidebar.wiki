@@ -832,7 +832,7 @@ Whether to hide the comments section if there is no comment.
 ```
 
 **utility_sep**  
-Specify the separator among the post metadata. These are: author, date/time and comments. Defaults to: `|`.
+Specify the separator between the post metadata. These are: author, date/time and comments. Defaults to: `|`.
 
 ```text
 [pissc display_author=true display_date=true comments=true utility_sep="/"]
@@ -861,78 +861,283 @@ Whether to display the metadata section after the title of the post.
 ### The categories of the post
 
 **categories**  
+Whether to display the categories of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc categories=true]
+```
 
 **categ_text**  
+Specify the text to be used before the categories. Defaults to: "Category:".
+
+```text
+[pissc categories=true categ_text="Post categories:"]
+```
 
 **categ_sep**  
+Specify the separator between the categories. Defaults to: `,`.
+
+```text
+[pissc categories=true categ_sep=""]
+```
 
 **categ_before_title**  
+Whether to display the categories before the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc categories=true categ_before_title=true]
+```
 
 **categ_after_title**  
+Whether to display the categories after the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc categories=true categ_after_title=true]
+```
 
 ### The tags of the post
 
 **tags**  
+Whether to display the tags of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc tags=true]
+```
 
 **tags_text**  
+Specify the text to be used before the tags. Defaults to: "Category:".
+
+```text
+[pissc tags=true tags_text="Post tags:"]
+```
 
 **hashtag**  
+Specify the hashtag (a character before each tag). Defaults to: `#`.
+
+```text
+[pissc tags=true hashtag=""]
+```
 
 **tag_sep**  
+Specify the separator between the tags. Defaults to an empty string.
+
+```text
+[pissc tags=true tag_sep=","]
+```
 
 **tags_before_title**  
+Whether to display the tags before the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc tags=true tags_before_title=true]
+```
 
 **tags_after_title**  
+Whether to display the tags after the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc tags=true tags_after_title=true]
+```
 
 ### The custom taxonomies of the post
 
 **display_custom_tax**  
+Whether to display the custom taxonomies of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_custom_tax=true]
+```
 
 **term_hashtag**  
+Specify the hashtag (a character before each tag) between custom taxonomies. Defaults to an empty string.
+
+```text
+[pissc display_custom_tax=true term_hashtag="#"]
+```
 
 **term_sep**  
+Specify the separator between the custom taxonomies. Defaults to: `,`.
+
+```text
+[pissc display_custom_tax=true term_sep=""]
+```
 
 **ctaxs_before_title**  
+Whether to display the custom taxonomies before the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_custom_tax=true ctaxs_before_title=true]
+```
 
 **ctaxs_after_title**  
+Whether to display the custom taxonomies after the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc display_custom_tax=true ctaxs_after_title=true]
+```
 
 ### The custom field
 
 **custom_field_all**  
+Whether to display all the custom fields of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc custom_field_all=true]
+```
 
 **custom_field**  
+Whether to display a single custom field of the post.
 
-**custom_field_txt**  
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc custom_field=true]
+```
 
 **meta**  
+Specify the single custom field to be displayed.
+
+```text
+[pissc custom_field=true meta="my-meta"]
+```
+
+**custom_field_txt**  
+Specify the text to be used before the custom fields. Defaults to an empty string.
+
+```text
+[pissc custom_field=true meta="my-meta" custom_field_txt="Price:"]
+```
 
 **custom_field_count**  
+Specify the length of the custom field content (in characters).
+
+```text
+[pissc custom_field=true meta="my-meta" custom_field_count=10]
+```
 
 **custom_field_hellip**  
+Specify the horizontal hellipsis when truncating the content of the custom field. Defaults to: `...`.
+
+```text
+[pissc custom_field=true meta="my-meta" custom_field_count=10 custom_field_hellip=""]
+```
 
 **custom_field_key**  
+Whether to display the custom field key too.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc custom_field=true meta="my-meta" custom_field_key=true]
+```
 
 **custom_field_sep**  
+Specify the separator between meta key and value. Defaults to: `:`.
+
+```text
+[pissc custom_field=true meta="my-meta" custom_field_key=true custom_field_sep="="]
+```
 
 **cf_before_title**  
+Whether to display the custom field(s) before the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc custom_field_all=true cf_before_title=true]
+```
 
 **cf_after_title**  
+Whether to display the custom field(s) after the title of the post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc custom_field_all=true cf_after_title=true]
+```
 
 ### The link to the archive
 
 **archive_link**  
+Whether to display the link to the archive.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc archive_link=true link_to="tag" tax_term_name="post-formats"]
+```
 
 **link_to**  
+Specify the type of taxonomy for the archive link.
+
+```text
+[pissc archive_link=true link_to="tag" tax_term_name="post-formats"]
+```
 
 **tax_name**  
+Specify the taxonomy name for the archive link. Use this option only if you have chosen `custom_taxonomy` in the previous `link_to` option.
+
+```text
+[pissc archive_link=true link_to="custom_taxonomy" tax_name="genre" tax_term_name="science"]
+```
 
 **tax_term_name**  
+Specify the term name for the archive link.
+
+```text
+[pissc archive_link=true link_to="custom_taxonomy" tax_name="genre" tax_term_name="science"]
+```
 
 **archive_text**  
+pecify the text to be used for the archive link. Defaults to: "Display all posts under %s" (where `%s` will be substituted by the taxonomy term name).
+
+```text
+[pissc archive_link=true link_to="tag" tax_term_name="post-formats" archive_text="Go to the archive of %s"]
+```
 
 ### When no posts found
 
 **nopost_text**  
+Specify the text to be used when no posts are found. Defaults to: "No posts yet.".
+
+```text
+[pissc nopost_text="Currently there are no posts."]
+```
 
 ### Styles
 
