@@ -1142,43 +1142,161 @@ Specify the text to be used when no posts are found. Defaults to: "No posts yet.
 ### Styles
 
 **margin_unit**  
+Specify the measuring unit for margins.
+
+* `px` - *Default.*
+* `%`
+* `em`
+* `rem`
+
+```text
+[pissc margin_unit="em" title_margin=1]
+```
 
 **intro_margin**  
+Specify the bottom margin for introduction.
+
+```text
+[pissc intro_margin=15]
+```
 
 **title_margin**  
+Specify the bottom margin for the title.
+
+```text
+[pissc title_margin=15]
+```
 
 **side_image_margin**  
+Specify the left and right margin for the featured image.
+
+```text
+[pissc side_image_margin=15]
+```
 
 **bottom_image_margin**  
+Specify the bottom margin for the featured image.
+
+```text
+[pissc bottom_image_margin=15]
+```
 
 **excerpt_margin**  
+Specify the bottom margin for the excerpt.
+
+```text
+[pissc excerpt_margin=15]
+```
 
 **utility_margin**  
+Specify the bottom margin for the post metadata.
+
+```text
+[pissc utility_margin=15]
+```
 
 **categories_margin**  
+Specify the bottom margin for the categories.
+
+```text
+[pissc categories_margin=15]
+```
 
 **tags_margin**  
+Specify the bottom margin for the tags.
+
+```text
+[pissc tags_margin=15]
+```
 
 **terms_margin**  
+Specify the bottom margin for the custom taxonomies.
+
+```text
+[pissc terms_margin=15]
+```
 
 **custom_field_margin**  
+Specify the bottom margin for the custom fields.
+
+```text
+[pissc custom_field_margin=15]
+```
 
 **archive_margin**  
+Specify the bottom margin for the archive link.
+
+```text
+[pissc archive_margin=15]
+```
 
 **noposts_margin**  
+Specify the bottom margin for the "no posts" text.
+
+```text
+[pissc noposts_margin=15]
+```
 
 ### Extras
 
 **list_element**  
+Specify the type of list for the post.
+
+* `ul` - *Default.* Unordered list.
+* `ol` - Ordered list.
+
+```text
+[pissc list_element="ol"]
+```
 
 **remove_bullets**  
+Whether to try to remove the bullets and the extra left space from the list elements.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc remove_bullets=true]
+```
 
 **add_wp_post_classes**  
+Whether to add the standard WordPress classes to each post.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc add_wp_post_classes=true]
+```
 
 ### Debug
 
 **admin_only**  
+Whether to display the debugging information only to administrators.
+
+* `true` - *Default.*
+* `false`
+
+```text
+[pissc admin_only=false]
+```
 
 **debug_query**  
+Whether to display the query of the shortcode.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc debug_query=true]
+```
 
 **debug_params**  
+Whether to display the full set of parameters of the shortcode.
+
+* `true`
+* `false` - *Default.*
+
+```text
+[pissc debug_params=true]
+```
