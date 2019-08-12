@@ -1,10 +1,10 @@
-- [Installation](#installation)
-- [Adding a custom image size](#adding-a-custom-image-size)
-- [Floating the featured image](#floating-the-featured-image)
-- [Types of text to display](#types-of-text-to-display)
-- [Getting posts from various types of post](#getting-posts-from-various-types-of-post)
-	- [Getting posts from any type of posts](#getting-posts-from-any-type-of-posts)
-	- [Getting posts from multiple post types](#getting-posts-from-multiple-post-types)
+* [Installation](#installation)
+* [Adding a custom image size](#adding-a-custom-image-size)
+* [Floating the featured image](#floating-the-featured-image)
+* [Types of text to display](#types-of-text-to-display)
+* [Getting posts from various types of post](#getting-posts-from-various-types-of-post)
+  * [Getting posts from any type of posts](#getting-posts-from-any-type-of-posts)
+  * [Getting posts from multiple post types](#getting-posts-from-multiple-post-types)
 
 ## Installation
 
@@ -101,7 +101,7 @@ You can get posts from multiple post types or from any types.
 
 ### Getting posts from any type of posts
 
-Just set `Any` in **Post type** field. This tell Posts in Sidebar to get any type of posts (regular posts, pages, custom post types, etc.), except revisions and custom post types with `exclude_from_search` set to `true`.
+Just set `Any` in **Post type** field. This tells Posts in Sidebar to get any type of posts (regular posts, pages, custom post types, etc.), except revisions and custom post types with `exclude_from_search` set to `true`.
 
 The result can be something like this:
 
@@ -109,7 +109,7 @@ The result can be something like this:
 
 ### Getting posts from multiple post types
 
-If you want to get posts that have `exclude_from_search` set to `true` (for example, bbPress creates its own custom post types with this option activated), define the various custom post types in “Multiple post types” field.
+If you want to get posts that have `exclude_from_search` set to `true` (for example, bbPress creates its own custom post types with this option activated), define the various custom post types in "Multiple post types" field.
 
 For example, you can get posts from regular posts, pages, "book" custom post type, and "topic" bbPress custom post type:
 
