@@ -30,8 +30,6 @@ Here is a list of examples.
 
 ## Examples
 
-Note. Some options require a boolean value (true or false). In this case, you can use `true`/`false` or even `1`/`0`.
-
 ### Display a list of n recent posts
 
 ```text
@@ -121,8 +119,8 @@ Specify the author ID. This option supports multiple IDs comma separated, for ex
 **posts_by_comments**  
 Get posts by recent comments. Only published posts, in descending order, will be retrieved.
 
-* `true` - Get posts by recent comments.
-* `false` - *Default.*
+* `1` - Get posts by recent comments.
+* `0` - *Default.*
 
 ```text
 [pissc posts_by_comments=1]
@@ -255,9 +253,9 @@ Specify the keyword search to get the posts.
 **has_password**  
 Specify if the retrieved posts should have or not a password.
 
-* `"null"` - *Default.* String to be used as is, i.e. `"null"`. This means get posts with and without password.
-* `true` - String to be used as is, i.e. `"true"`. This means get posts with password.
-* `false` - String to be used as is, i.e. `"false"`. This means get posts without password.
+* `null` - *Default.* String to be used as is, i.e. `null`. This means get posts with and without password.
+* `true` - String to be used as is, i.e. `true`. This means get posts with password.
+* `false` - String to be used as is, i.e. `false`. This means get posts without password.
 
 ```text
 [pissc has_password="null"]
@@ -273,11 +271,11 @@ Get posts with the specified password.
 **ignore_sticky**  
 Specify if sticky posts will be managed as normal posts. Accepted values:
 
-* `true` - Ignore sticky post status.
-* `false` - Do not ignore sticky post status. The default option.
+* `1` - Ignore sticky post status.
+* `0` - Do not ignore sticky post status. The default option.
 
 ```text
-[pissc ignore_sticky=true]
+[pissc ignore_sticky=1]
 ```
 
 ### Custom taxonomy query
@@ -329,7 +327,7 @@ Operator to test.
 ### Date query
 
 ```text
-[pissc post_type="post" ignore_sticky=true date_after_year="2017" date_before_year="2018" date_before_month="03" date_before_day="01" date_inclusive=true date_column="post_date" display_date=true debug_query=true]
+[pissc post_type="post" ignore_sticky=1 date_after_year="2017" date_before_year="2018" date_before_month="03" date_before_day="01" date_inclusive=1 date_column="post_date" display_date=1 debug_query=1]
 ```
 
 **date_year**  
@@ -352,7 +350,7 @@ Get posts published after a certain date.
 **date_inclusive**  
 For after/before, whether exact value should be matched or not.
 
-* `true/false` (bool).
+* `1/0` (bool).
 
 **date_column**  
 Column to query against.
@@ -383,7 +381,7 @@ The type of time to be used.
 ### Custom fields query
 
 ```text
-[pissc post_type="post" mq_relation="OR" mq_key_aa="price" mq_value_aa="150" mq_compare_aa="=" mq_type_aa="NUMERIC" mq_key_ba="color" mq_value_ba="green" mq_compare_ba="LIKE" mq_type_ba="CHAR" mq_relation_a="AND" mq_key_ab="size" mq_value_ab="large" mq_compare_ab="LIKE" ignore_sticky=true debug_query=true]
+[pissc post_type="post" mq_relation="OR" mq_key_aa="price" mq_value_aa="150" mq_compare_aa="=" mq_type_aa="NUMERIC" mq_key_ba="color" mq_value_ba="green" mq_compare_ba="LIKE" mq_type_ba="CHAR" mq_relation_a="AND" mq_key_ab="size" mq_value_ab="large" mq_compare_ab="LIKE" ignore_sticky=1]
 ```
 
 **mq_relation**  
@@ -428,7 +426,7 @@ Specify the IDs of the authors whose posts must be excluded. Accepts IDs, comma 
 Automatically exclude the current post in single post or the current page in single page.
 
 ```text
-[pissc exclude_current_post=true]
+[pissc exclude_current_post=1]
 ```
 
 **post_not_in**  
@@ -464,21 +462,21 @@ Exclude posts whose parent is in the specified IDs. Accepts IDs, comma separated
 **display_title**  
 Whether the title of the post should be displayed.
 
-* `true`
-* `false` - *Default.*
+* `1` - *Default.*
+* `0`
 
 ```text
-[pissc display_title=false]
+[pissc display_title=0]
 ```
 
 **link_on_title**  
 Whether the title of the post should be linked to the post itself.
 
-* `true` - *Default.*
-* `false`
+* `1` - *Default.*
+* `0`
 
 ```text
-[pissc link_on_title=false]
+[pissc link_on_title=0]
 ```
 
 **html_title_type_of**  
@@ -500,11 +498,11 @@ The type of HTML tag for post title.
 **arrow**  
 Whether an HTML arrow should be displayed after the title.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc link_on_title=false]
+[pissc link_on_title=0]
 ```
 
 **title_length**  
@@ -527,11 +525,11 @@ The measuring unit to be used for the title length.
 **title_hellipsis**  
 Whether the shortened title should be followed by an hellipsis (`...`).
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc title_length=30 title_length_unit="chars" title_hellipsis=true]
+[pissc title_length=30 title_length_unit="chars" title_hellipsis=1]
 ```
 
 ### The text of the post
@@ -578,11 +576,11 @@ Specify the text to be used for "Read more..." link. The "Read more" text will b
 **exc_arrow**  
 Whether to display an arrow after the text of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc exc_arrow=true]
+[pissc exc_arrow=1]
 ```
 
 ### The featured image of the post
@@ -590,18 +588,18 @@ Whether to display an arrow after the text of the post.
 **display_image**  
 Whether the featured image of the post should be displayed.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_image=true]
+[pissc display_image=1]
 ```
 
 **image_size**  
 Specify the size of the featured image. The sizes are created by the current theme or by other plugins.
 
 ```text
-[pissc display_image=true image_size="post-thumbnail"]
+[pissc display_image=1 image_size="post-thumbnail"]
 ```
 
 **image_align**  
@@ -613,51 +611,51 @@ Specify the alignment of the featured image.
 * `center`
 
 ```text
-[pissc display_image=true image_size="post-thumbnail" image_align="center"]
+[pissc display_image=1 image_size="post-thumbnail" image_align="center"]
 ```
 
 **image_link_to_post**  
 Whether the featured image should be linked to the post.
 
-* `true` - *Default.*
-* `false`
+* `1` - *Default.*
+* `0`
 
 ```text
-[pissc display_image=true image_link_to_post=false]
+[pissc display_image=1 image_link_to_post=0]
 ```
 
 **image_link**  
 Specify the custom URL where the featured image should be linked to.
 
 ```text
-[pissc display_image=true image_size="post-thumbnail" image_link="https://www.example.com"]
+[pissc display_image=1 image_size="post-thumbnail" image_link="https://www.example.com"]
 ```
 
 **custom_image_url**  
 Specify the URI of an image to be used instead of the standard featured image.
 
 ```text
-[pissc display_image=true image_size="post-thumbnail" custom_image_url="https://www.example.com/images/image.jpg"]
+[pissc display_image=1 image_size="post-thumbnail" custom_image_url="https://www.example.com/images/image.jpg"]
 ```
 
 **custom_img_no_thumb**  
 Whether the `custom_image_url` should be used only if the post doesn't have a featured image.
 
-* `true` - *Default.*
-* `false`
+* `1` - *Default.*
+* `0`
 
 ```text
-[pissc display_image=true image_size="post-thumbnail" custom_image_url="https://www.example.com/images/image.jpg" custom_img_no_thumb=true]
+[pissc display_image=1 image_size="post-thumbnail" custom_image_url="https://www.example.com/images/image.jpg" custom_img_no_thumb=1]
 ```
 
 **image_before_title**  
 Whether the featured image should be displayed before the title.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_image=true image_size="post-thumbnail" image_align="center" image_before_title=true]
+[pissc display_image=1 image_size="post-thumbnail" image_align="center" image_before_title=1]
 ```
 
 ### Author, date and comments
@@ -665,52 +663,52 @@ Whether the featured image should be displayed before the title.
 **display_author**  
 Whether to display the author of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_author=true]
+[pissc display_author=1]
 ```
 
 **author_text**  
 Specify the text to be used before the author name. Defaults to: "By".
 
 ```text
-[pissc display_author=true author_text="Written by"]
+[pissc display_author=1 author_text="Written by"]
 ```
 
 **linkify_author**  
 Whether the author's name should be linked to his archive.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_author=true author_text="Written by" linkify_author=true]
+[pissc display_author=1 author_text="Written by" linkify_author=1]
 ```
 
 **gravatar_display**  
 Whether to display the author's Gravatar.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_author=true author_text="Written by" linkify_author=true gravatar_display=true]
+[pissc display_author=1 author_text="Written by" linkify_author=1 gravatar_display=1]
 ```
 
 **gravatar_size**  
 Specify the size in pixels of the Gravatar image. Default size is 32 pixels.
 
 ```text
-[pissc display_author=true author_text="Written by" linkify_author=true gravatar_display=true gravatar_size=32]
+[pissc display_author=1 author_text="Written by" linkify_author=1 gravatar_display=1 gravatar_size=32]
 ```
 
 **gravatar_default**  
 Specify the URI of the Gravatar image, if the standard should not be used.
 
 ```text
-[pissc display_author=true author_text="Written by" linkify_author=true gravatar_display=true gravatar_default="http://example.com/image.jpg"]
+[pissc display_author=1 author_text="Written by" linkify_author=1 gravatar_display=1 gravatar_default="http://example.com/image.jpg"]
 ```
 
 **gravatar_position**  
@@ -721,155 +719,155 @@ Specify the position of the Gravatar.
 * `next_author` - *Default.* Next to the author name.
 
 ```text
-[pissc display_author=true gravatar_display=true gravatar_position="next_title"]
+[pissc display_author=1 gravatar_display=1 gravatar_position="next_title"]
 ```
 
 **display_date**  
 Whether to display the date of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_date=true]
+[pissc display_date=1]
 ```
 
 **date_text**  
 Specify the text to be used before the date. Defaults to: "Published on".
 
 ```text
-[pissc display_date=true date_text="Published:"]
+[pissc display_date=1 date_text="Published:"]
 ```
 
 **linkify_date**  
 Whether the date should be linked to the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_date=true linkify_date=true]
+[pissc display_date=1 linkify_date=1]
 ```
 
 **display_time**  
 Whether to display the time of the post. Note that `display_date` must be active for this option to work.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_date=true display_time=true]
+[pissc display_date=1 display_time=1]
 ```
 
 **display_mod_date**  
 Whether to display the modification date of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_mod_date=true]
+[pissc display_mod_date=1]
 ```
 
 **mod_date_text**  
 Specify the text to be used before the modification date. Defaults to: "Modified on".
 
 ```text
-[pissc display_mod_date=true mod_date_text="Last edit on"]
+[pissc display_mod_date=1 mod_date_text="Last edit on"]
 ```
 
 **linkify_mod_date**  
 Whether the modification should be linked to the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_mod_date=true linkify_mod_date=true]
+[pissc display_mod_date=1 linkify_mod_date=1]
 ```
 
 **display_mod_time**  
 Whether to display the time of the post modification. Note that `display_mod_date` must be active for this option to work.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_mod_date=true display_mod_time=true]
+[pissc display_mod_date=1 display_mod_time=1]
 ```
 
 **comments**  
 Whether to display the post comments number.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc comments=true]
+[pissc comments=1]
 ```
 
 **comments_text**  
 Specify the text to be used before the post comments number. Defaults to: "Comments:".
 
 ```text
-[pissc comments=true comments_text="Comments number:"]
+[pissc comments=1 comments_text="Comments number:"]
 ```
 
 **linkify_comments**  
 Whether the post comments number should be linked to the post comments.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc comments=true linkify_comments=true]
+[pissc comments=1 linkify_comments=1]
 ```
 
 **display_comm_num_only**  
 Whether to display the comments number only.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc comments=true display_comm_num_only=true]
+[pissc comments=1 display_comm_num_only=1]
 ```
 
 **hide_zero_comments**  
 Whether to hide the comments section if there is no comment.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc comments=true hide_zero_comments=true]
+[pissc comments=1 hide_zero_comments=1]
 ```
 
 **utility_sep**  
 Specify the separator between the post metadata. These are: author, date/time and comments. Defaults to: `|`.
 
 ```text
-[pissc display_author=true display_date=true comments=true utility_sep="/"]
+[pissc display_author=1 display_date=1 comments=1 utility_sep="/"]
 ```
 
 **utility_before_title**  
 Whether to display the metadata section before the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_author=true display_date=true comments=true utility_before_title=true]
+[pissc display_author=1 display_date=1 comments=1 utility_before_title=1]
 ```
 
 **utility_after_title**  
 Whether to display the metadata section after the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_author=true display_date=true comments=true utility_after_title=true]
+[pissc display_author=1 display_date=1 comments=1 utility_after_title=1]
 ```
 
 ### The categories of the post
@@ -877,45 +875,45 @@ Whether to display the metadata section after the title of the post.
 **categories**  
 Whether to display the categories of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc categories=true]
+[pissc categories=1]
 ```
 
 **categ_text**  
 Specify the text to be used before the categories. Defaults to: "Category:".
 
 ```text
-[pissc categories=true categ_text="Post categories:"]
+[pissc categories=1 categ_text="Post categories:"]
 ```
 
 **categ_sep**  
 Specify the separator between the categories. Defaults to: `,`.
 
 ```text
-[pissc categories=true categ_sep=""]
+[pissc categories=1 categ_sep=""]
 ```
 
 **categ_before_title**  
 Whether to display the categories before the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc categories=true categ_before_title=true]
+[pissc categories=1 categ_before_title=1]
 ```
 
 **categ_after_title**  
 Whether to display the categories after the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc categories=true categ_after_title=true]
+[pissc categories=1 categ_after_title=1]
 ```
 
 ### The tags of the post
@@ -923,52 +921,52 @@ Whether to display the categories after the title of the post.
 **tags**  
 Whether to display the tags of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc tags=true]
+[pissc tags=1]
 ```
 
 **tags_text**  
 Specify the text to be used before the tags. Defaults to: "Category:".
 
 ```text
-[pissc tags=true tags_text="Post tags:"]
+[pissc tags=1 tags_text="Post tags:"]
 ```
 
 **hashtag**  
 Specify the hashtag (a character before each tag). Defaults to: `#`.
 
 ```text
-[pissc tags=true hashtag=""]
+[pissc tags=1 hashtag=""]
 ```
 
 **tag_sep**  
 Specify the separator between the tags. Defaults to an empty string.
 
 ```text
-[pissc tags=true tag_sep=","]
+[pissc tags=1 tag_sep=","]
 ```
 
 **tags_before_title**  
 Whether to display the tags before the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc tags=true tags_before_title=true]
+[pissc tags=1 tags_before_title=1]
 ```
 
 **tags_after_title**  
 Whether to display the tags after the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc tags=true tags_after_title=true]
+[pissc tags=1 tags_after_title=1]
 ```
 
 ### The custom taxonomies of the post
@@ -976,45 +974,45 @@ Whether to display the tags after the title of the post.
 **display_custom_tax**  
 Whether to display the custom taxonomies of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_custom_tax=true]
+[pissc display_custom_tax=1]
 ```
 
 **term_hashtag**  
 Specify the hashtag (a character before each tag) between custom taxonomies. Defaults to an empty string.
 
 ```text
-[pissc display_custom_tax=true term_hashtag="#"]
+[pissc display_custom_tax=1 term_hashtag="#"]
 ```
 
 **term_sep**  
 Specify the separator between the custom taxonomies. Defaults to: `,`.
 
 ```text
-[pissc display_custom_tax=true term_sep=""]
+[pissc display_custom_tax=1 term_sep=""]
 ```
 
 **ctaxs_before_title**  
 Whether to display the custom taxonomies before the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_custom_tax=true ctaxs_before_title=true]
+[pissc display_custom_tax=1 ctaxs_before_title=1]
 ```
 
 **ctaxs_after_title**  
 Whether to display the custom taxonomies after the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc display_custom_tax=true ctaxs_after_title=true]
+[pissc display_custom_tax=1 ctaxs_after_title=1]
 ```
 
 ### The custom field
@@ -1022,86 +1020,86 @@ Whether to display the custom taxonomies after the title of the post.
 **custom_field_all**  
 Whether to display all the custom fields of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc custom_field_all=true]
+[pissc custom_field_all=1]
 ```
 
 **custom_field**  
 Whether to display a single custom field of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc custom_field=true]
+[pissc custom_field=1]
 ```
 
 **meta**  
 Specify the single custom field to be displayed.
 
 ```text
-[pissc custom_field=true meta="my-meta"]
+[pissc custom_field=1 meta="my-meta"]
 ```
 
 **custom_field_txt**  
 Specify the text to be used before the custom fields. Defaults to an empty string.
 
 ```text
-[pissc custom_field=true meta="my-meta" custom_field_txt="Price:"]
+[pissc custom_field=1 meta="my-meta" custom_field_txt="Price:"]
 ```
 
 **custom_field_count**  
 Specify the length of the custom field content (in characters).
 
 ```text
-[pissc custom_field=true meta="my-meta" custom_field_count=10]
+[pissc custom_field=1 meta="my-meta" custom_field_count=10]
 ```
 
 **custom_field_hellip**  
 Specify the horizontal hellipsis when truncating the content of the custom field. Defaults to: `...`.
 
 ```text
-[pissc custom_field=true meta="my-meta" custom_field_count=10 custom_field_hellip=""]
+[pissc custom_field=1 meta="my-meta" custom_field_count=10 custom_field_hellip=""]
 ```
 
 **custom_field_key**  
 Whether to display the custom field key too.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc custom_field=true meta="my-meta" custom_field_key=true]
+[pissc custom_field=1 meta="my-meta" custom_field_key=1]
 ```
 
 **custom_field_sep**  
 Specify the separator between meta key and value. Defaults to: `:`.
 
 ```text
-[pissc custom_field=true meta="my-meta" custom_field_key=true custom_field_sep="="]
+[pissc custom_field=1 meta="my-meta" custom_field_key=1 custom_field_sep="="]
 ```
 
 **cf_before_title**  
 Whether to display the custom field(s) before the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc custom_field_all=true cf_before_title=true]
+[pissc custom_field_all=1 cf_before_title=1]
 ```
 
 **cf_after_title**  
 Whether to display the custom field(s) after the title of the post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc custom_field_all=true cf_after_title=true]
+[pissc custom_field_all=1 cf_after_title=1]
 ```
 
 ### The link to the archive
@@ -1109,39 +1107,39 @@ Whether to display the custom field(s) after the title of the post.
 **archive_link**  
 Whether to display the link to the archive.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc archive_link=true link_to="tag" tax_term_name="post-formats"]
+[pissc archive_link=1 link_to="tag" tax_term_name="post-formats"]
 ```
 
 **link_to**  
 Specify the type of taxonomy for the archive link.
 
 ```text
-[pissc archive_link=true link_to="tag" tax_term_name="post-formats"]
+[pissc archive_link=1 link_to="tag" tax_term_name="post-formats"]
 ```
 
 **tax_name**  
 Specify the taxonomy name for the archive link. Use this option only if you have chosen `custom_taxonomy` in the previous `link_to` option.
 
 ```text
-[pissc archive_link=true link_to="custom_taxonomy" tax_name="genre" tax_term_name="science"]
+[pissc archive_link=1 link_to="custom_taxonomy" tax_name="genre" tax_term_name="science"]
 ```
 
 **tax_term_name**  
 Specify the term name for the archive link.
 
 ```text
-[pissc archive_link=true link_to="custom_taxonomy" tax_name="genre" tax_term_name="science"]
+[pissc archive_link=1 link_to="custom_taxonomy" tax_name="genre" tax_term_name="science"]
 ```
 
 **archive_text**  
 pecify the text to be used for the archive link. Defaults to: "Display all posts under %s" (where `%s` will be substituted by the taxonomy term name).
 
 ```text
-[pissc archive_link=true link_to="tag" tax_term_name="post-formats" archive_text="Go to the archive of %s"]
+[pissc archive_link=1 link_to="tag" tax_term_name="post-formats" archive_text="Go to the archive of %s"]
 ```
 
 ### When no posts found
@@ -1266,21 +1264,21 @@ Specify the type of list for the post.
 **remove_bullets**  
 Whether to try to remove the bullets and the extra left space from the list elements.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc remove_bullets=true]
+[pissc remove_bullets=1]
 ```
 
 **add_wp_post_classes**  
 Whether to add the standard WordPress classes to each post.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc add_wp_post_classes=true]
+[pissc add_wp_post_classes=1]
 ```
 
 ### Debug
@@ -1288,29 +1286,29 @@ Whether to add the standard WordPress classes to each post.
 **admin_only**  
 Whether to display the debugging information only to administrators.
 
-* `true` - *Default.*
-* `false`
+* `1` - *Default.*
+* `0`
 
 ```text
-[pissc admin_only=false]
+[pissc admin_only=0]
 ```
 
 **debug_query**  
 Whether to display the query of the shortcode.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc debug_query=true]
+[pissc debug_query=1]
 ```
 
 **debug_params**  
 Whether to display the full set of parameters of the shortcode.
 
-* `true`
-* `false` - *Default.*
+* `1`
+* `0` - *Default.*
 
 ```text
-[pissc debug_params=true]
+[pissc debug_params=1]
 ```
