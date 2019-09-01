@@ -472,7 +472,7 @@ Whether the title of the post should be displayed.
 ```
 
 **link_on_title**  
-Wheter the title of the post should be linked to the post itself.
+Whether the title of the post should be linked to the post itself.
 
 * `true` - *Default.*
 * `false`
@@ -481,8 +481,24 @@ Wheter the title of the post should be linked to the post itself.
 [pissc link_on_title=false]
 ```
 
+**html_title_type_of**  
+The type of HTML tag for post title.
+
+* `p` - *Default.*
+* `h1`
+* `h2`
+* `h3`
+* `h4`
+* `h5`
+* `h6`
+* `h7`
+
+```text
+[pissc html_title_type_of="h3"]
+```
+
 **arrow**  
-Wheter an HTML arrow should be displayed after the title.
+Whether an HTML arrow should be displayed after the title.
 
 * `true`
 * `false` - *Default.*
@@ -509,7 +525,7 @@ The measuring unit to be used for the title length.
 ```
 
 **title_hellipsis**  
-Wheter the shortened title should be followed by an hellipsis (`...`).
+Whether the shortened title should be followed by an hellipsis (`...`).
 
 * `true`
 * `false` - *Default.*
@@ -635,7 +651,7 @@ Whether the `custom_image_url` should be used only if the post doesn't have a fe
 ```
 
 **image_before_title**  
-Wheter the featured image should be displayed before the title.
+Whether the featured image should be displayed before the title.
 
 * `true`
 * `false` - *Default.*
@@ -783,7 +799,7 @@ Whether to display the time of the post modification. Note that `display_mod_dat
 ```
 
 **comments**  
-Wheter to display the post comments number.
+Whether to display the post comments number.
 
 * `true`
 * `false` - *Default.*

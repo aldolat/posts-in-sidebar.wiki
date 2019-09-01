@@ -1,14 +1,14 @@
 * [The default options of the main function](#the-default-options-of-the-main-function)
 * [Filtering the output](#filtering-the-output)
-	* [Hooks for single classes](#hooks-for-single-classes)
-		* [Adding a single class](#adding-a-single-class)
-		* [Adding multiple classes](#adding-multiple-classes)
-	* [Hook for all the classes](#hook-for-all-the-classes)
-	* [Hooks for categories and tags list](#hooks-for-categories-and-tags-list)
-	* [Filtering the widget title](#filtering-the-widget-title)
-		* [Change the title of all the widgets of any plugin](#change-the-title-of-all-the-widgets-of-any-plugin)
-		* [Change the title of all the widgets of a specific plugin](#change-the-title-of-all-the-widgets-of-a-specific-plugin)
-		* [Change the title of a specific instance of a plugin](#change-the-title-of-a-specific-instance-of-a-plugin)
+  * [Hooks for single classes](#hooks-for-single-classes)
+    * [Adding a single class](#adding-a-single-class)
+    * [Adding multiple classes](#adding-multiple-classes)
+  * [Hook for all the classes](#hook-for-all-the-classes)
+  * [Hooks for categories and tags list](#hooks-for-categories-and-tags-list)
+  * [Filtering the widget title](#filtering-the-widget-title)
+    * [Change the title of all the widgets of any plugin](#change-the-title-of-all-the-widgets-of-any-plugin)
+    * [Change the title of all the widgets of a specific plugin](#change-the-title-of-all-the-widgets-of-a-specific-plugin)
+    * [Change the title of a specific instance of a plugin](#change-the-title-of-a-specific-instance-of-a-plugin)
 * [The "Get posts from taxonomy using custom field" option](#the-get-posts-from-taxonomy-using-custom-field-option)
 
 ## The default options of the main function
@@ -263,6 +263,7 @@ $defaults = array(
     'title_length'               => 0,
     'title_length_unit'          => 'words',
     'title_hellipsis'            => true,
+    'html_title_type_of'         => 'p',
 
     // The featured image of the post.
     'display_image'              => false,

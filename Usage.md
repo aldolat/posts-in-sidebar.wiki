@@ -56,9 +56,9 @@ The widget panel has a dropdown menu to make floating the image displayed:
 
 If you select an option different than "Do not change", the widget will add the WordPress standard classes to the image. The class names are:
 
-- `alignleft`
-- `alignright`
-- `aligncenter`
+* `alignleft`
+* `alignright`
+* `aligncenter`
 
 Usually WordPress themes already have these classes; if not, add this code to your CSS file (look for `style.css` in the root folder of your theme):
 
