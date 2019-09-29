@@ -1285,7 +1285,7 @@ Whether to add the standard WordPress classes to each post.
 ### Cache
 
 **cached**  
-Whether to enable cache.
+Whether to enable the cache.
 
 * `1`
 * `0` - *Default.*
@@ -1295,16 +1295,20 @@ Whether to enable cache.
 ```
 
 **cache_time**  
-The maximum time in seconds the cache will be valid. Default value is `3600`.
+The maximum time in seconds the cache will be valid for. Default value is `3600`.
 
 Please note that this is the *maximum time* (whithout a minimum age) beyond which the cache will be reset. *Maximum time* means that, for whatever reason, the cache could be reset by another process, for example a database update. In other words, transients might disappear one second after you set them, or 24 hours, but they will never be around after the expiration time. For more information, see <https://codex.wordpress.org/Transients_API>.
+
+To change the chache time, also `shortcode_id` must be changed.
 
 ```text
 [pissc number=3 ignore_sticky=1 orderby="rand" cached=1 cache_time=86400]
 ```
 
 **shortcode_id**  
-The ID for the shortcode.
+The ID for the shortcode. Default value is `pis_noid`.
+
+Is is mandatory to define a shortcode ID if the user is using more than one single shortcode in a single page, in order to avoid conflicts.
 
 The ID is used:
 
