@@ -1308,7 +1308,7 @@ To change the chache time, also `shortcode_id` must be changed.
 **shortcode_id**  
 The ID for the shortcode. Default value is `pis_noid`.
 
-Is is mandatory to define a shortcode ID if the user is using more than one single shortcode in a single page, in order to avoid conflicts.
+Is is mandatory to define a shortcode ID if the user is using more than one single shortcode a website, in order to avoid conflicts.
 
 The ID is used:
 
