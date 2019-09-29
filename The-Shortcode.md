@@ -1308,7 +1308,7 @@ The ID for the shortcode.
 
 The ID is used:
 
-* to uniquely identify a shortcode in the HTML structure and to store;
+* to uniquely identify a shortcode in the HTML structure;
 * to store information in the database, such as the transients.
 
 Changing the value of `shortcode_id` will reset the cache for that shortcode.
