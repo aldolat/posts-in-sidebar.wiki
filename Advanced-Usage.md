@@ -648,4 +648,4 @@ You can also sort the retrieved posts using the other options, for example:
 
 A possible result could be the following:
 
-![An example of upcoming events.](/aldolat/posts-in-sidebar/wiki/images/cf-date-2.png)
+![An example of upcoming events.](/aldolat/posts-in-sidebar/wiki/images/cf-date-3.png)
