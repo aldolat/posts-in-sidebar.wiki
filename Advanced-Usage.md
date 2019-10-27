@@ -645,3 +645,7 @@ For the example above (*give me all posts that have an event after today*) the s
 You can also sort the retrieved posts using the other options, for example:
 
 ![Sorting the posts.](/aldolat/posts-in-sidebar/wiki/images/cf-date-2.png)
+
+A possible result could be the following:
+
+![An example of upcoming events.](/aldolat/posts-in-sidebar/wiki/images/cf-date-2.png)
