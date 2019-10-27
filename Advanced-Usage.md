@@ -10,6 +10,7 @@
     * [Change the title of all the widgets of a specific plugin](#change-the-title-of-all-the-widgets-of-a-specific-plugin)
     * [Change the title of a specific instance of a plugin](#change-the-title-of-a-specific-instance-of-a-plugin)
 * [The "Get posts from taxonomy using custom field" option](#the-get-posts-from-taxonomy-using-custom-field-option)
+* [Using `now` as Custom field value when comparing dates](#using-now-as-custom-field-value-when-comparing-dates)
 
 ## The default options of the main function
 
@@ -608,3 +609,39 @@ These steps are necessary:
 * In every post of the site, that could have one or more categories, decide which category/tag of the post should be used to get posts from and write its slug or ID in the Custom field value. Make sure that the post is under that category/tag. Before making these changes, the user must decide if he want to use categories or tags.
 * After having made this, create a widget of Posts in Sidebar activating the section "Get posts from taxonomy using custom field". Fill in the field for the custom field key and the type of taxonomy.
 * Save the widget and test the results.
+
+## Using `now` as Custom field value when comparing dates
+
+Custom field can contain any type of text, even a date, for example:
+
+`2020-01-01 01:10`
+
+or even:
+
+`2020-01-01`
+
+This is useful when the post, for example, contains an event and you want to store the event date as a value in a separate field. This lets you search posts based on that field, for example: *give me all the posts that have an event date after 2020-01-01*, or for example: *give me all posts that have an event after today*.
+
+Let's say we have a series of posts, where we wrote about events. Each post speaks of an event. In a custom field we store the date of the event:
+
+* key of the custom field: `date`;
+* content of the custom field: the date of the event.
+
+Now, we want to show in the sidebar those posts that have `date` as custom field key and the event is in the future (i.e., after now).
+
+While it's simple to setup the formula for the first example (*give me all the posts that have an event date after 2020-01-01*), it was impossible to setup a dinamic date (*today*) for the second example (*give me all posts that have an event after today*).
+
+Starting from 4.9.0, you can use the word `now` for the custom field value, if the custom field is a date.
+
+For the example above (*give me all posts that have an event after today*) the setup is the following:
+
+![Give me all posts that have an event after today.](/aldolat/posts-in-sidebar/wiki/images/cf-date-1.png)
+
+* **Custom field key A1**: insert the key of the custom field, in this case `date`;
+* **Custom field value**: insert `now` and *Posts in Sidebar* will change it with the current date and time;
+* **Operator**: choose `>` (greater than); used in conjunction with `now` means *after now*;
+* **Type**: choose the type of custom field value; use `DATE` when using a simple date (for example, 2019-10-27), or `DATETIME` when using a date and a time (for example, 2019-10-27 22:45:00).
+
+You can also sort the retrieved posts using the other options, for example:
+
+![Sorting the posts.](/aldolat/posts-in-sidebar/wiki/images/cf-date-2.png)
