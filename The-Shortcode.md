@@ -420,14 +420,14 @@ CUstom field type. Accepts: `NUMERIC`, `BINARY`, `CHAR`, `DATE`, `DATETIME`, `DE
 
 The shortcode can get posts that have a custom field where the meta key is equal to the currently logged-in user.
 
-**get_from_username**
+**get_from_username**  
 Insert the username used for getting posts that have this username as meta key.
 
 ```text
 [pissc number=3 get_from_username=1]
 ```
 
-**dont_ignore_params_username**
+**dont_ignore_params_username**  
 Whether the other parameters for the query should be considered or not.
 
 ```text
