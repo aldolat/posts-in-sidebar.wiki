@@ -14,7 +14,7 @@
 
 ## The default options of the main function
 
-As of version 4.5.1, these are the default options of the main function `pis_posts_in_sidebar()`:
+As of version 4.10.0, these are the default options of the main function `pis_posts_in_sidebar()`:
 
 ```php
 $defaults = array(
@@ -256,6 +256,14 @@ $defaults = array(
     'cat_not_in'                 => '', // Category ID, comma separated.
     'tag_not_in'                 => '', // Tag ID, comma separated.
     'post_parent_not_in'         => '',
+
+    // Get posts from user login name.
+    'get_from_username'          => false,
+
+    /*
+     * Do not ignore other parameters when changing query using current user login name.
+     */
+    'dont_ignore_params_username'=> false,
 
     // The title of the post.
     'display_title'              => true,

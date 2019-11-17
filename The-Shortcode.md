@@ -6,19 +6,21 @@
   * [Display the three most recent posts from the "markup" category and customize the "Read more" link text](#display-the-three-most-recent-posts-from-the-markup-category-and-customize-the-read-more-link-text)
   * [Display the two most recent posts with "Books" post type and display all the taxonomies (custom and WordPress standard)](#display-the-two-most-recent-posts-with-books-post-type-and-display-all-the-taxonomies-custom-and-wordpress-standard)
 * [Options of the shortcode](#options-of-the-shortcode)
-  * [Posts retrieving](#posts-retrieving)
-  * [Custom taxonomy query](#custom-taxonomy-query)
-  * [Date query](#date-query)
-  * [Custom fields query](#custom-fields-query)
-  * [Posts exclusion](#posts-exclusion)
-  * [The title of the post](#the-title-of-the-post)
-  * [The text of the post](#the-text-of-the-post)
-  * [The featured image of the post](#the-featured-image-of-the-post)
-  * [Author, date and comments](#author-date-and-comments)
-  * [The categories of the post](#the-categories-of-the-post)
-  * [The tags of the post](#the-tags-of-the-post)
-  * [The custom taxonomies of the post](#the-custom-taxonomies-of-the-post)
-  * [The custom field](#the-custom-field)
+  * [Getting posts](#getting-posts)
+    * [Custom taxonomy query](#custom-taxonomy-query)
+    * [Date query](#date-query)
+    * [Custom fields query](#custom-fields-query)
+    * [Get posts from username](#get-posts-from-username)
+    * [Excluding posts](#excluding-posts)
+  * [Displaying posts](#displaying-posts)
+    * [The title of the post](#the-title-of-the-post)
+    * [The text of the post](#the-text-of-the-post)
+    * [The featured image of the post](#the-featured-image-of-the-post)
+    * [Author, date and comments](#author-date-and-comments)
+    * [The categories of the post](#the-categories-of-the-post)
+    * [The tags of the post](#the-tags-of-the-post)
+    * [The custom taxonomies of the post](#the-custom-taxonomies-of-the-post)
+    * [The custom field](#the-custom-field)
   * [The link to the archive](#the-link-to-the-archive)
   * [When no posts found](#when-no-posts-found)
   * [Styles](#styles)
@@ -73,7 +75,7 @@ where `n` is the number of posts inserted in "Blog pages show at most" located i
 
 You can use these options the customize the output of the shortcode.
 
-### Posts retrieving
+### Getting posts
 
 **post_type**  
 Specify the post type to retrieve. Accepted values:
@@ -279,7 +281,7 @@ Specify if sticky posts will be managed as normal posts. Accepted values:
 [pissc ignore_sticky=1]
 ```
 
-### Custom taxonomy query
+#### Custom taxonomy query
 
 ```text
 [pissc post_type="any" relation="AND" taxonomy_aa="category" field_aa="slug" terms_aa="aciform" operator_aa="IN" taxonomy_ba="post_tag" field_ba="term_id" terms_ba="116,121" operator_ba="IN"]
@@ -325,7 +327,7 @@ Operator to test.
 * `NOT IN` - Get that do not have the taxonomies.
 * `AND` - Get posts that have all the taxonomies.
 
-### Date query
+#### Date query
 
 ```text
 [pissc post_type="post" ignore_sticky=1 date_after_year="2017" date_before_year="2018" date_before_month="03" date_before_day="01" date_inclusive=1 date_column="post_date" display_date=1 debug_query=1]
@@ -379,7 +381,7 @@ The type of time to be used.
 * `minute`
 * `second`
 
-### Custom fields query
+#### Custom fields query
 
 ```text
 [pissc post_type="post" mq_relation="OR" mq_key_aa="price" mq_value_aa="150" mq_compare_aa="=" mq_type_aa="NUMERIC" mq_key_ba="color" mq_value_ba="green" mq_compare_ba="LIKE" mq_type_ba="CHAR" mq_relation_a="AND" mq_key_ab="size" mq_value_ab="large" mq_compare_ab="LIKE" ignore_sticky=1]
@@ -414,7 +416,25 @@ Operator to test for values. Accepts: `=`, `!=`, `>`, `>=`, `<`, `<=`, `LIKE`, `
 **mq_type_bb**  
 CUstom field type. Accepts: `NUMERIC`, `BINARY`, `CHAR`, `DATE`, `DATETIME`, `DECIMAL`, `SIGNED`, `TIME`, `UNSIGNED`.
 
-### Posts exclusion
+#### Get posts from username
+
+The shortcode can get posts that have a custom field where the meta key is equal to the currently logged-in user.
+
+**get_from_username**
+Insert the username used for getting posts that have this username as meta key.
+
+```text
+[pissc number=3 get_from_username=1]
+```
+
+**dont_ignore_params_username**
+Whether the other parameters for the query should be considered or not.
+
+```text
+[pissc number=3 get_from_username=1 dont_ignore_params_username=1]
+```
+
+#### Excluding posts
 
 **author_not_in**  
 Specify the IDs of the authors whose posts must be excluded. Accepts IDs, comma separated.
@@ -458,7 +478,9 @@ Exclude posts whose parent is in the specified IDs. Accepts IDs, comma separated
 [pissc post_parent_not_in="547,15,92"]
 ```
 
-### The title of the post
+### Displaying posts
+
+#### The title of the post
 
 **display_title**  
 Whether the title of the post should be displayed.
@@ -533,7 +555,7 @@ Whether the shortened title should be followed by an hellipsis (`...`).
 [pissc title_length=30 title_length_unit="chars" title_hellipsis=1]
 ```
 
-### The text of the post
+#### The text of the post
 
 **excerpt**  
 Specify the type of post's text to display.
@@ -584,7 +606,7 @@ Whether to display an arrow after the text of the post.
 [pissc exc_arrow=1]
 ```
 
-### The featured image of the post
+#### The featured image of the post
 
 **display_image**  
 Whether the featured image of the post should be displayed.
@@ -659,7 +681,7 @@ Whether the featured image should be displayed before the title.
 [pissc display_image=1 image_size="post-thumbnail" image_align="center" image_before_title=1]
 ```
 
-### Author, date and comments
+#### Author, date and comments
 
 **display_author**  
 Whether to display the author of the post.
@@ -871,7 +893,7 @@ Whether to display the metadata section after the title of the post.
 [pissc display_author=1 display_date=1 comments=1 utility_after_title=1]
 ```
 
-### The categories of the post
+#### The categories of the post
 
 **categories**  
 Whether to display the categories of the post.
@@ -917,7 +939,7 @@ Whether to display the categories after the title of the post.
 [pissc categories=1 categ_after_title=1]
 ```
 
-### The tags of the post
+#### The tags of the post
 
 **tags**  
 Whether to display the tags of the post.
@@ -970,7 +992,7 @@ Whether to display the tags after the title of the post.
 [pissc tags=1 tags_after_title=1]
 ```
 
-### The custom taxonomies of the post
+#### The custom taxonomies of the post
 
 **display_custom_tax**  
 Whether to display the custom taxonomies of the post.
@@ -1016,7 +1038,7 @@ Whether to display the custom taxonomies after the title of the post.
 [pissc display_custom_tax=1 ctaxs_after_title=1]
 ```
 
-### The custom field
+#### The custom field
 
 **custom_field_all**  
 Whether to display all the custom fields of the post.
