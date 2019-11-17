@@ -249,14 +249,6 @@ $defaults = array(
     'mq_compare_bb'              => '',
     'mq_type_bb'                 => '',
 
-    // Posts exclusion.
-    'author_not_in'              => '',
-    'exclude_current_post'       => false,
-    'post_not_in'                => '',
-    'cat_not_in'                 => '', // Category ID, comma separated.
-    'tag_not_in'                 => '', // Tag ID, comma separated.
-    'post_parent_not_in'         => '',
-
     // Get posts from user login name.
     'get_from_username'          => false,
 
@@ -264,6 +256,14 @@ $defaults = array(
      * Do not ignore other parameters when changing query using current user login name.
      */
     'dont_ignore_params_username'=> false,
+
+    // Posts exclusion.
+    'author_not_in'              => '',
+    'exclude_current_post'       => false,
+    'post_not_in'                => '',
+    'cat_not_in'                 => '', // Category ID, comma separated.
+    'tag_not_in'                 => '', // Tag ID, comma separated.
+    'post_parent_not_in'         => '',
 
     // The title of the post.
     'display_title'              => true,
