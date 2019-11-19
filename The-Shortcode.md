@@ -952,7 +952,7 @@ Whether to display the tags of the post.
 ```
 
 **tags_text**  
-Specify the text to be used before the tags. Defaults to: "Category:".
+Specify the text to be used before the tags. Defaults to: "Tags:".
 
 ```text
 [pissc tags=1 tags_text="Post tags:"]
