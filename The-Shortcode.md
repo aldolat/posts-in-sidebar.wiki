@@ -1321,7 +1321,7 @@ The maximum time in seconds the cache will be valid for. Default value is `3600`
 
 Please note that this is the *maximum time* (whithout a minimum age) beyond which the cache will be reset. *Maximum time* means that, for whatever reason, the cache could be reset by another process, for example a database update. In other words, transients might disappear one second after you set them, or 24 hours, but they will never be around after the expiration time. For more information, see <https://codex.wordpress.org/Transients_API>.
 
-To change the chache time, also `shortcode_id` must be changed.
+To change the cache time, also `shortcode_id` must be changed.
 
 ```text
 [pissc number=3 ignore_sticky=1 orderby="rand" cached=1 cache_time=86400]
