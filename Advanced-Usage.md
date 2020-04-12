@@ -251,6 +251,7 @@ $defaults = array(
 
     // Get posts from user login name.
     'get_from_username'          => false,
+    'use_categories'             => false,
 
     /*
      * Do not ignore other parameters when changing query using current user login name.
