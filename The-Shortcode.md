@@ -418,13 +418,23 @@ CUstom field type. Accepts: `NUMERIC`, `BINARY`, `CHAR`, `DATE`, `DATETIME`, `DE
 
 #### Get posts from username
 
-The shortcode can get posts that have a custom field where the meta key is equal to the currently logged-in user.
+The shortcode can get posts that:
+
+* have a custom field where the meta key is equal to the currently logged-in user;
+* or have a category where the category name is equal to the currently logged-in user.
 
 **get_from_username**
 Whether the username of the currently logged-in user is used for getting posts that have this username as meta key.
 
 ```text
 [pissc number=3 get_from_username=1]
+```
+
+**use_categories**
+Same as before, but using categories instead. Make sure to activate also the option above.
+
+```text
+[pissc number=3 get_from_username=1 use_categories=1]
 ```
 
 **dont_ignore_params_username**
